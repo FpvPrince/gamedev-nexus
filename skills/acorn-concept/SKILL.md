@@ -1,13 +1,13 @@
 ---
 name: acorn-concept
-description: Подготовка локального концепта персонажа или предмета для Hunyuan3D через SDXL и ComfyUI.
+description: Prepare local SDXL concept art requests for ComfyUI.
 ---
 
-# Концепт для 3D
+# 3D concept art
 
-Пути к скриптам отсчитывай от каталога этого навыка. Результаты пиши в рабочую папку проекта.
+Resolve scripts relative to this skill folder. Write output to the project workspace.
 
-1. Выдели силуэт, материал, пропорции и один узнаваемый акцент. Запиши англоязычный запрос для одного объекта целиком, без текста, теней на фоне и пересечений с оружием.
-2. Собери тело запроса командой python scripts/graph.py draft.json --prompt "..." --seed 1729. Проверь checkpoint через GET http://127.0.0.1:8188/object_info/CheckpointLoaderSimple. Используй --checkpoint с точным именем совместимой модели SDXL.
-3. При задаче на рендер отправь JSON целиком локальному POST /prompt, проверь /history/{prompt_id} и фактический PNG. При недоступном сервере передай JSON и укажи, что рендера нет.
-4. Сравни варианты с разным seed при 128 px. Оставь один ракурс с читаемыми лапами, ушами и хвостом. Проверь маску на светлом и тёмном фоне. Запиши модель, запрос и seed.
+1. Choose a silhouette, materials, proportions and one distinctive feature. Describe a single full object against a clean background. Keep props separate from the silhouette and avoid text or cast shadows.
+2. Run python scripts/graph.py draft.json --prompt "..." --seed 1729. Check GET http://127.0.0.1:8188/object_info/CheckpointLoaderSimple and pass the exact SDXL model filename with --checkpoint.
+3. For a requested render, send the entire JSON body to the local POST /prompt endpoint. Check /history/{prompt_id} and inspect the PNG. If the server is unavailable, deliver the JSON and explain that no render ran.
+4. Compare seeds at 128 px. Pick a view that keeps small features distinct. Check the mask on light and dark backgrounds. Record the model, prompt and seed.

@@ -1,12 +1,12 @@
 ---
 name: acorn-sfx
-description: Создание локальных WAV для взмаха, попадания и подбора предмета без моделей.
+description: Create sword swings, impacts and pickup sounds offline.
 ---
 
-# Игровые звуки
+# Game sound effects
 
-Пути к скриптам отсчитывай от каталога этого навыка. Результаты пиши в рабочую папку проекта.
+Resolve scripts relative to this skill folder. Write output to the project workspace.
 
-1. Запусти python scripts/fx.py swing01.wav swing --seed 41. Выбирай swing, hit или coin. Сделай три варианта с разными seed в новых файлах. Проверь отсутствие клиппинга, щелчков и случайной тишины.
-2. Синхронизируй пик взмаха примерно через 170 мс от старта с быстрым участком движения клинка. Ставь звук контакта по подтверждённому попаданию. При промахе оставляй взмах.
-3. Для интерфейса используй AudioStreamPlayer, для источника в мире AudioStreamPlayer3D. Проверь повторную атаку и баланс с музыкой. Укажи, какие варианты прослушаны.
+1. Run python scripts/fx.py swing01.wav swing --seed 41. Choose swing, hit or coin. Generate three versions with different seeds and filenames. Check for clipping, clicks and unexpected silence.
+2. Align the swing peak, roughly 170 ms after playback starts, with the fastest part of the blade motion. Play an impact only on confirmed contact. Keep the swing on a miss.
+3. Use AudioStreamPlayer for UI sounds and AudioStreamPlayer3D for world sources. Test rapid attacks and the balance against music. Report which variants you listened to.

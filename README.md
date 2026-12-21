@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="#ru">Русский</a> &nbsp; · &nbsp; <a href="#en">English</a> &nbsp; · &nbsp; <a href="https://github.com/FpvPrince/acorn-gamedev-toolkit/archive/refs/heads/main.zip"><b>Download ZIP</b></a> &nbsp; · &nbsp; <a href="CONTRIBUTING.md">Contribute</a>
+<a href="#quick-start">Quick start</a> &nbsp; · &nbsp; <a href="#agent-skills">Agent skills</a> &nbsp; · &nbsp; <a href="https://github.com/FpvPrince/acorn-gamedev-toolkit/archive/refs/heads/main.zip"><b>Download ZIP</b></a> &nbsp; · &nbsp; <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
 <p align="center">
@@ -13,72 +13,56 @@
 <a href="catalog/tools.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg"><img src="assets/tools.svg" alt="Acorn · tools" width="49%"></picture></a>
 </p>
 
-<a id="ru"></a>
+# Acorn GameDev Toolkit
 
-## С чего начать
+Find a Godot plug-in, choose a Blender tool or try a local workflow for generating assets. Acorn indexes **254 resources** and includes six agent skills, Python utilities and a ComfyUI workflow.
 
-**Acorn** объединяет 254 записи о разработке игр. Внутри есть шесть готовых навыков, скрипты на Python и граф Hunyuan3D. Сторонние плагины, навыки и ассеты открываются на страницах авторов. В подборке есть бесплатные ресурсы, пробные наборы и платные альтернативы.
+| Collection | Entries | What you can do |
+| --- | ---: | --- |
+| [Godot](catalog/godot.md) | 65 | Prototype movement, combat, cameras, UI and inventory systems |
+| [Blender](catalog/blender.md) | 73 | Refine meshes, rig characters, bake materials and export assets |
+| [Agent skills](catalog/skills.md) | 67 | Use six bundled skills or explore 61 upstream skills |
+| [Creative and production tools](catalog/tools.md) | 49 | Work with 3D generation, images, sound, music and profiling |
 
-Скачайте ZIP, распакуйте и откройте **index.html** в браузере. Поиск по названию, задаче и лицензии работает без сети. Чтобы получить файлы от авторов, понадобится интернет.
+## Quick start
 
-| Задача | С чего начать |
-| --- | --- |
-| Собрать игровой прототип | [Godot](catalog/godot.md) · контроллер персонажа, камера, урон и инвентарь |
-| Подготовить модель к игре | [Blender](catalog/blender.md) · ретопология, UV, риг и экспорт |
-| Дать агенту конкретную задачу | [67 навыков](catalog/skills.md) · 6 в комплекте и 61 у авторов |
-| Генерировать локально | [Инструменты](catalog/tools.md) · ComfyUI, Hunyuan3D, TripoSR, материалы, эффекты и музыка |
+[Download the ZIP](https://github.com/FpvPrince/acorn-gamedev-toolkit/archive/refs/heads/main.zip), extract it and open **index.html** in your browser. Search by task, name or license offline. Follow a resource link to get the current release from its author.
 
-### Попробовать за минуту
-
-Для команд ниже достаточно Python 3.10+. Выполняйте их из корня распакованного репозитория. Для повторного запуска выберите новые имена выходных файлов.
+With Python 3.10 or later, run these commands from the repository root. The examples use the standard library and run on a CPU.
 
 ```sh
 python tools/catalog.py blender rig
+python tools/catalog.py --license MIT godot
 python skills/acorn-texture/scripts/tile.py wood --size 256
 python skills/acorn-sfx/scripts/fx.py swing.wav swing
 python skills/acorn-music/scripts/loop.py theme.wav --bpm 120
 ```
 
-Получите четыре PNG-карты дерева, звук взмаха и музыкальный цикл на восемь секунд. Для этих примеров видеокарта и нейросетевые модели не требуются.
+The generators produce four wood texture maps, a sword swing and an eight-second music loop. Choose fresh output names when repeating the commands.
 
-### Подключить навык
+## Agent skills
 
-Откройте [skills/](skills/) и прочитайте SKILL.md. Скопируйте папку нужного навыка целиком в каталог навыков агента. Для стороннего навыка используйте Git и временную папку.
+Open the [bundled skills](skills/) and read the relevant `SKILL.md`. Copy the entire skill folder to your agent's skills directory so its scripts and references stay together.
+
+To inspect a third-party skill, install Git and choose a temporary review folder. Preview the source first, then fetch it.
 
 ```sh
 python tools/fetch_skill.py blender-core ../acorn-review --dry-run
 python tools/fetch_skill.py blender-core ../acorn-review
 ```
 
-Первая команда показывает источник. Вторая получает снимок репозитория автора и выводит путь к навыку. Загрузчик не активирует навыки и не запускает их скрипты. Перед подключением проверьте инструкции, лицензию и зависимости. Папка shared некоторых авторов нужна нескольким навыкам.
+The helper checks out the author's repository and prints the path to the skill. It leaves installation to you. Review the license, instructions and scripts before enabling a skill. Some projects keep dependencies in a shared folder outside the skill directory.
 
-### От концепта до Godot
+## From concept art to Godot
 
-1. [acorn-concept](skills/acorn-concept) собирает JSON для локального ComfyUI. Параметр `--tile` требует узлов [Seamless Tiling](https://github.com/spinagon/ComfyUI-seamless-tiling).
-2. [acorn-hunyuan3d-local](skills/acorn-hunyuan3d-local) описывает генерацию геометрии по изображению. [Граф](workflows/hunyuan.json) рассчитан на Hunyuan3D 2.0. Понадобятся отдельные веса и совместимая версия ComfyUI.
-3. [acorn-blender-review](skills/acorn-blender-review) помогает проверить модель, материалы и анимацию. Для отчёта по GLB выполните `python tools/glb_report.py model.glb`. После этого проверьте модель в тестовой сцене Godot.
+1. **Prepare a concept.** [Acorn Concept](skills/acorn-concept/) creates a request for a local SDXL workflow. Run `python skills/acorn-concept/scripts/graph.py concept.json` to write the request without submitting it. The optional `--tile` mode requires [Seamless Tiling](https://github.com/spinagon/ComfyUI-seamless-tiling).
+2. **Generate a mesh.** [Acorn Hunyuan3D](skills/acorn-hunyuan3d-local/) explains how to use the [ComfyUI graph](workflows/hunyuan.json) with Hunyuan3D 2.0. Install the model weights and a compatible ComfyUI version separately. This step produces geometry only.
+3. **Check the export.** Follow [Acorn Blender Review](skills/acorn-blender-review/) to inspect the silhouette, materials and animation. Run `python tools/glb_report.py model.glb` for a mesh, material and clip inventory. Reimport the model into a test scene in Godot to check scale and motion.
 
----
+## Contributing and licensing
 
-<a id="en"></a>
+[Suggest a resource](CONTRIBUTING.md) or edit the [catalog data](catalog.json). Run `python tools/check.py` to test the included utilities offline.
 
-## English
+The [MIT license](LICENSE) covers Acorn's original code and documentation. Linked projects, weights, datasets and assets retain their own terms. The catalog includes free resources, samples and paid alternatives. Check compatibility and usage rights for the release you plan to use.
 
-**Acorn** is a searchable directory of 254 game development resources. Browse [Godot](catalog/godot.md), [Blender](catalog/blender.md), [agent skills](catalog/skills.md) or [creative tools](catalog/tools.md). Entries use original project names with Russian task notes. Some products offer sample packs or paid editions.
-
-Download the ZIP and open **index.html** locally. Search works offline. The six [bundled skills](skills/) cover concepts, textures, sound effects, music, Hunyuan3D and Blender review. Other entries link to their authors. The repository contains no game projects, model weights or third-party installers.
-
-```sh
-python tools/catalog.py --license MIT blender
-python tools/fetch_skill.py music-gen ../acorn-review --dry-run
-python skills/acorn-concept/scripts/graph.py concept.json
-python tools/check.py
-```
-
-Use Python 3.10+ for the included tools. Remove the dry-run flag to fetch a skill's upstream repository with Git into a new folder. Inspect licenses, supporting folders and scripts before enabling a skill. The concept script writes a request body only. Running neural workflows requires a separate local ComfyUI setup and compatible weights.
-
-## Лицензии / Licensing
-
-[MIT](LICENSE) covers the original Acorn code and documentation. Linked projects, models, datasets, weights and assets keep their own terms. Confirm compatibility and redistribution rights with each upstream project. A missing license field does not grant permission.
-
-[ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; AXIOM RITE &nbsp; · &nbsp; [Предложить ресурс / Suggest a resource](CONTRIBUTING.md)
+[ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; AXIOM RITE

@@ -1,12 +1,12 @@
 ---
 name: acorn-music
-description: Локальный синтез музыкальной петли, подбор темпа и проверка стыка в Godot.
+description: Synthesize a looping WAV at a chosen tempo.
 ---
 
-# Музыкальные петли
+# Music loops
 
-Пути к скриптам отсчитывай от каталога этого навыка. Результаты пиши в рабочую папку проекта.
+Resolve scripts relative to this skill folder. Write output to the project workspace.
 
-1. Определи настроение и темп сцены. Запусти python scripts/loop.py theme.wav --bpm 120 --key 0. Это исходный четырёхтактовый мотив в 4/4. Для нового мотива измени ноты в рабочей копии скрипта, сохраняя 32 восьмых.
-2. Проверь длину round(44100 × 960 / BPM) кадров, амплитуду и три прохода стыка. Для длинной аранжировки используй LMMS либо отдельный локальный ACE-Step при наличии весов. Хвост реверберации перенеси в начало копии и прослушай границу.
-3. Включи повтор полного диапазона в импорте WAV. Выведи на отдельную шину Music. Зафиксируй BPM, тональность, границы цикла и происхождение семплов.
+1. Choose a mood and tempo. Run python scripts/loop.py theme.wav --bpm 120 --key 0 for a four-bar motif in 4/4. To change the melody, edit the notes in a working copy and keep 32 eighth notes.
+2. Check the expected length of round(44100 × 960 / BPM) frames, peak levels and three passes through the loop point. For a longer arrangement use LMMS or local ACE-Step with compatible weights. Wrap the reverb tail onto the beginning of a copy and listen for clicks.
+3. Enable full-length looping in the Godot WAV import settings. Route playback to a Music bus. Document the tempo, key, loop points and sample sources.

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Концепт для 3D"
-  short_description: "Концепт персонажа через локальный SDXL"
-  default_prompt: "Используй $acorn-concept для подготовки игровых ресурсов локально и проверь результат."
+  display_name: "3D concept art"
+  short_description: "Prepare local SDXL concept art requests for ComfyUI"
+  default_prompt: "Use $acorn-concept to prepare local game assets and verify the result."

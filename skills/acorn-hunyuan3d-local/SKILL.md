@@ -1,6 +1,6 @@
 ---
 name: acorn-hunyuan3d-local
-description: Создание геометрии из PNG через локальный ComfyUI и Hunyuan3D 2.0.
+description: Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0.
 ---
 
 # acorn-hunyuan3d-local

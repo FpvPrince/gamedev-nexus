@@ -1,4 +1,4 @@
 interface:
-  display_name: "Текстуры для Godot"
-  short_description: "Бесшовные карты дерева для Godot"
-  default_prompt: "Используй $acorn-texture для подготовки игровых ресурсов локально и проверь результат."
+  display_name: "Textures for Godot"
+  short_description: "Generate seamless wood textures and review material maps"
+  default_prompt: "Use $acorn-texture to prepare local game assets and verify the result."

@@ -32,7 +32,7 @@ def build():
     for cat in sorted(set(r['category'] for r in items)):
         selected = [r for r in items if r['category']==cat]
         lines = [f'# {cat} · {len(selected)}','','[Home](../README.md) · [JSON](../catalog.json)','',
-                 '| Resource | Category | Назначение | License¹ |','|---|---|---|---|']
+                 '| Resource | Category | Use case | License¹ |','|---|---|---|---|']
         for row in selected:
             url = row['url']
             if url.startswith('skills/'):
@@ -40,7 +40,7 @@ def build():
             name = row['name']
             fields = [f'[{name}]({url})', row['topic'],row['description'],row['license'] or '—']
             lines.append('| '+' | '.join(x.replace('|',r'\|') for x in fields)+' |')
-        lines += ['','¹ Сведения из исходного каталога. Тире означает, что лицензию нужно уточнить у автора. Перед использованием проверьте условия конкретной версии.']
+        lines += ['','¹ License labels reflect the catalog snapshot. A dash means the license is unconfirmed. Check the terms for the exact release before use.']
         (ROOT/'catalog'/(cat.lower()+'.md')).write_text('\n'.join(lines)+'\n',encoding='utf8')
 
 

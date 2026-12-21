@@ -1,4 +1,4 @@
 interface:
-  display_name: "Музыкальные петли"
-  short_description: "Музыкальная петля с заданным темпом"
-  default_prompt: "Используй $acorn-music для подготовки игровых ресурсов локально и проверь результат."
+  display_name: "Music loops"
+  short_description: "Synthesize a looping WAV at a chosen tempo"
+  default_prompt: "Use $acorn-music to prepare local game assets and verify the result."

@@ -1,6 +1,6 @@
 ---
 name: acorn-blender-review
-description: Проверка игровой модели Blender перед экспортом в Godot.
+description: Review a Blender model before exporting it to Godot.
 ---
 
 # acorn-blender-review
