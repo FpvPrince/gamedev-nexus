@@ -21,17 +21,17 @@ with tempfile.TemporaryDirectory() as folder:
     cwd = Path(folder)
     def run(path, *params):
         return subprocess.check_output([sys.executable,str(ROOT/path),*params],cwd=cwd)
-    run("skills/acorn-texture/scripts/tile.py", "wood", "--size", "64")
+    run("skills/nexus-texture/scripts/tile.py", "wood", "--size", "64")
     images = list((cwd/"wood").glob("*.png"))
     assert len(images)==4
     for img in images:
         assert struct.unpack(">II", img.read_bytes()[16:24]) == (64,64)
-    run("skills/acorn-sfx/scripts/fx.py", "hit.wav", "hit")
-    run("skills/acorn-music/scripts/loop.py", "music.wav")
+    run("skills/nexus-sfx/scripts/fx.py", "hit.wav", "hit")
+    run("skills/nexus-music/scripts/loop.py", "music.wav")
     for name, frames in [("hit.wav",22050),("music.wav",352800)]:
         with wave.open(str(cwd/name),"rb") as audio:
             assert audio.getnframes()==frames
-    run("skills/acorn-concept/scripts/graph.py","concept.json")
+    run("skills/nexus-concept/scripts/graph.py","concept.json")
     assert len(json.loads((cwd/"concept.json").read_text())["prompt"])==7
     assert json.loads((ROOT/"workflows/hunyuan.json").read_text())["2"]["class_type"]=="LoadImage"
     payload = b'{"asset":{"version":"2.0"}} '

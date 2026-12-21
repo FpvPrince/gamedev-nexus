@@ -1,4 +1,4 @@
 interface:
   display_name: "Game sound effects"
   short_description: "Create sword swings, impacts and pickup sounds offline"
-  default_prompt: "Use $acorn-sfx to prepare local game assets and verify the result."
+  default_prompt: "Use $nexus-sfx to prepare local game assets and verify the result."

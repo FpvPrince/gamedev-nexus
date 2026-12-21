@@ -1,5 +1,5 @@
 ---
-name: acorn-sfx
+name: nexus-sfx
 description: Create sword swings, impacts and pickup sounds offline.
 ---
 

@@ -1,9 +1,9 @@
 ---
-name: acorn-hunyuan3d-local
+name: nexus-hunyuan3d-local
 description: Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0.
 ---
 
-# acorn-hunyuan3d-local
+# nexus-hunyuan3d-local
 
 Start with a single, isolated view. Verify the source image rights and the checkpoint terms. Keep source and output separate.
 1. Inspect the ComfyUI API graph in workflows/hunyuan.json in this repository. Locate an existing local ComfyUI instance and compare the graph with its /object_info. Never submit to a remote service by default.

@@ -1,5 +1,5 @@
 ---
-name: acorn-concept
+name: nexus-concept
 description: Prepare local SDXL concept art requests for ComfyUI.
 ---
 

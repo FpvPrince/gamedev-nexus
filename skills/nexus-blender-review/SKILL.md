@@ -1,9 +1,9 @@
 ---
-name: acorn-blender-review
+name: nexus-blender-review
 description: Review a Blender model before exporting it to Godot.
 ---
 
-# acorn-blender-review
+# nexus-blender-review
 
 Record the intended size, axes, use, closest camera, and moving parts. Save the source before editing.
 1. Review silhouette in front, side and three-quarter views. Check stray meshes, normals, transforms, texture paths and visible joins.

@@ -21,5 +21,5 @@ if a.tile:model=node(8,'SeamlessTile',model=model,tiling='enable',copy_model='Ma
 samples=node(5,'KSampler',model=model,positive=positive,negative=negative,latent_image=latent,seed=a.seed,steps=24,cfg=6.0,sampler_name='euler',scheduler='normal',denoise=1.0)
 args=dict(samples=samples,vae=['1',2])
 img=node(6,'CircularVAEDecode',**args,tiling='enable') if a.tile else node(6,'VAEDecode',**args)
-node(7,'SaveImage',images=img,filename_prefix='Acorn/tile' if a.tile else 'Acorn/concept')
+node(7,'SaveImage',images=img,filename_prefix='GameDevNexus/tile' if a.tile else 'GameDevNexus/concept')
 with open(a.file,'x',encoding='utf8') as f:json.dump({'prompt':g},f,indent=2)

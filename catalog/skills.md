@@ -65,11 +65,11 @@
 | [designing-retro-arcade-sound-kits](https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/designing-retro-arcade-sound-kits) | Community | Build a consistent set of arcade sound effects | MIT |
 | [sound](https://github.com/ruminoob/sound-skill/tree/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/sound) | Community | Synthesize and analyze audio locally | MIT |
 | [music-gen](https://github.com/sirruf/music-gen-skill/tree/a025267abd8b669035695f60ff22b54fc71c1362) | Community | Compose MIDI and render music | MIT |
-| [acorn-concept](../skills/acorn-concept) | Included | Prepare local SDXL concept art requests for ComfyUI | MIT |
-| [acorn-music](../skills/acorn-music) | Included | Synthesize a looping WAV at a chosen tempo | MIT |
-| [acorn-sfx](../skills/acorn-sfx) | Included | Create sword swings, impacts and pickup sounds offline | MIT |
-| [acorn-texture](../skills/acorn-texture) | Included | Generate seamless wood textures and review material maps | MIT |
-| [acorn-hunyuan3d-local](../skills/acorn-hunyuan3d-local) | Included | Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0 | MIT |
-| [acorn-blender-review](../skills/acorn-blender-review) | Included | Review a Blender model before exporting it to Godot | MIT |
+| [nexus-concept](../skills/nexus-concept) | Included | Prepare local SDXL concept art requests for ComfyUI | MIT |
+| [nexus-music](../skills/nexus-music) | Included | Synthesize a looping WAV at a chosen tempo | MIT |
+| [nexus-sfx](../skills/nexus-sfx) | Included | Create sword swings, impacts and pickup sounds offline | MIT |
+| [nexus-texture](../skills/nexus-texture) | Included | Generate seamless wood textures and review material maps | MIT |
+| [nexus-hunyuan3d-local](../skills/nexus-hunyuan3d-local) | Included | Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0 | MIT |
+| [nexus-blender-review](../skills/nexus-blender-review) | Included | Review a Blender model before exporting it to Godot | MIT |
 
 ¹ License labels reflect the catalog snapshot. A dash means the license is unconfirmed. Check the terms for the exact release before use.

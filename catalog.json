@@ -1593,50 +1593,50 @@
   },
   {
     "category": "Skills",
-    "name": "acorn-concept",
+    "name": "nexus-concept",
     "topic": "Included",
     "description": "Prepare local SDXL concept art requests for ComfyUI",
-    "url": "skills/acorn-concept",
+    "url": "skills/nexus-concept",
     "license": "MIT"
   },
   {
     "category": "Skills",
-    "name": "acorn-music",
+    "name": "nexus-music",
     "topic": "Included",
     "description": "Synthesize a looping WAV at a chosen tempo",
-    "url": "skills/acorn-music",
+    "url": "skills/nexus-music",
     "license": "MIT"
   },
   {
     "category": "Skills",
-    "name": "acorn-sfx",
+    "name": "nexus-sfx",
     "topic": "Included",
     "description": "Create sword swings, impacts and pickup sounds offline",
-    "url": "skills/acorn-sfx",
+    "url": "skills/nexus-sfx",
     "license": "MIT"
   },
   {
     "category": "Skills",
-    "name": "acorn-texture",
+    "name": "nexus-texture",
     "topic": "Included",
     "description": "Generate seamless wood textures and review material maps",
-    "url": "skills/acorn-texture",
+    "url": "skills/nexus-texture",
     "license": "MIT"
   },
   {
     "category": "Skills",
-    "name": "acorn-hunyuan3d-local",
+    "name": "nexus-hunyuan3d-local",
     "topic": "Included",
     "description": "Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0",
-    "url": "skills/acorn-hunyuan3d-local",
+    "url": "skills/nexus-hunyuan3d-local",
     "license": "MIT"
   },
   {
     "category": "Skills",
-    "name": "acorn-blender-review",
+    "name": "nexus-blender-review",
     "topic": "Included",
     "description": "Review a Blender model before exporting it to Godot",
-    "url": "skills/acorn-blender-review",
+    "url": "skills/nexus-blender-review",
     "license": "MIT"
   },
   {

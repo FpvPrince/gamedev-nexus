@@ -1,4 +1,4 @@
 interface:
   display_name: "Textures for Godot"
   short_description: "Generate seamless wood textures and review material maps"
-  default_prompt: "Use $acorn-texture to prepare local game assets and verify the result."
+  default_prompt: "Use $nexus-texture to prepare local game assets and verify the result."

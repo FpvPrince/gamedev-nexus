@@ -1,4 +1,4 @@
 interface:
   display_name: "3D concept art"
   short_description: "Prepare local SDXL concept art requests for ComfyUI"
-  default_prompt: "Use $acorn-concept to prepare local game assets and verify the result."
+  default_prompt: "Use $nexus-concept to prepare local game assets and verify the result."

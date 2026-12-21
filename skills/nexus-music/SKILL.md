@@ -1,5 +1,5 @@
 ---
-name: acorn-music
+name: nexus-music
 description: Synthesize a looping WAV at a chosen tempo.
 ---
 
