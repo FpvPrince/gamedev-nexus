@@ -1,0 +1,4 @@
+interface:
+  display_name: "Концепт для 3D"
+  short_description: "Концепт персонажа через локальный SDXL"
+  default_prompt: "Используй $acorn-concept для подготовки игровых ресурсов локально и проверь результат."

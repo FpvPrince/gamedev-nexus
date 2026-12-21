@@ -1,0 +1,4 @@
+interface:
+  display_name: "Текстуры для Godot"
+  short_description: "Бесшовные карты дерева для Godot"
+  default_prompt: "Используй $acorn-texture для подготовки игровых ресурсов локально и проверь результат."

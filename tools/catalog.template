@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acorn · Game development toolkit</title>
+<style>
+*{box-sizing:border-box}body{background:#0b0b0e;color:#ecebe6;font:16px/1.5 system-ui;margin:0 auto;max-width:1160px;padding:4vw}h1{font:normal clamp(30px,5vw,62px) Georgia,serif;letter-spacing:-.03em;line-height:1.07;margin:.35em 0}header{color:#b198d9;font-weight:700;letter-spacing:.16em;font-size:12px}p,small{color:#bcb7c6}nav,#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}nav{margin:30px 0 10px;grid-template-columns:2fr 1fr 1fr}input,select,article{border:1px solid #36323d;border-radius:12px;background:#151419;color:inherit;padding:15px;min-width:0;font:inherit}article{display:flex;flex-direction:column;overflow-wrap:anywhere;padding:20px}article:hover{border-color:#b198d9}a{color:#f4efe3;text-decoration-color:#9a85b9;text-underline-offset:5px;font-size:19px;font-weight:650}small{margin-bottom:10px}article p{font-size:15px;flex:1;margin:10px 0}span{font-size:13px;color:#b198d9}output{display:block;margin:16px 0;color:#cbb8eb} @media(max-width:670px){nav{grid-template-columns:1fr}}
+</style>
+<header>AXIOM RITE &nbsp; / &nbsp; ACORN &nbsp; ◇ &nbsp; GAME DEV</header>
+<h1>Инструменты разработчика</h1>
+<p>Ищите по задаче, названию и лицензии. Перед установкой проверьте условия и версии у автора.</p>
+<nav><input id="q" type="search" aria-label="Поиск" placeholder="Например, риг, звук, glTF"><select id="cat" aria-label="Раздел"><option value="">Все разделы</option></select><select id="lic" aria-label="Лицензия"><option value="">Все лицензии</option></select></nav>
+<output id="count" aria-live="polite"></output><main id="list"></main>
+<script>
+const items=/*DATA*/;
+const get=id=>document.getElementById(id);
+const [q,cat,lic,list]=['q','cat','lic','list'].map(get);
+for(const [el,field] of [[cat,'category'],[lic,'license']]){
+ for(const t of [...new Set(items.map(r=>r[field]||'Уточнить'))].sort())el.add(new Option(t,t));
+}
+function render(){
+ list.replaceChildren();
+ const terms=q.value.toLowerCase().trim().split(/\s+/);
+ for(const r of items){
+  if(cat.value&&r.category!==cat.value||lic.value&&(r.license||'Уточнить')!==lic.value)continue;
+  if(!terms.every(w=>Object.values(r).join(' ').toLowerCase().includes(w)))continue;
+  const card=document.createElement('article');
+  function add(tag,text){const el=document.createElement(tag);el.textContent=text;card.append(el);return el}
+  add('small',r.category+' · '+r.topic);
+  const a=add('a',r.name+' ↗');a.href=r.url.startsWith('skills/')?r.url+'/SKILL.md':r.url;a.target='_blank';a.rel='noopener noreferrer';
+  add('p',r.description);add('span',r.license||'Уточнить лицензию');list.append(card)
+ }
+ get('count').textContent=list.childElementCount+' / '+items.length
+}
+for(const el of [q,cat,lic])el.addEventListener('input',render);
+render();
+</script></html>

@@ -1,0 +1,2034 @@
+[
+  {
+    "category": "Godot",
+    "name": "LimboAI",
+    "topic": "Плагин",
+    "description": "ИИ и деревья поведения · 4.6+",
+    "url": "https://store.godotengine.org/asset/limbonaut/limboai/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Health, HitBoxes, HurtBoxes & HitScans",
+    "topic": "Плагин",
+    "description": "Урон, лечение и попадания в 2D и 3D · 4.5+",
+    "url": "https://store.godotengine.org/asset/cluttered-code/health-hitboxes-hurtboxes-hitscans/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Godot Gameplay Abilities",
+    "topic": "Плагин",
+    "description": "Навыки и условия активации · 4.4+",
+    "url": "https://store.godotengine.org/asset/octod/godot-gameplay-abilities/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Basic 3D Character Controller",
+    "topic": "Код",
+    "description": "Вид от третьего лица, бег и перекаты · 4.6+",
+    "url": "https://store.godotengine.org/asset/friendlycosmonaut/basic-3d-character-controller/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "GLoot",
+    "topic": "Плагин",
+    "description": "Инвентарь, вес и слоты · 4.4+",
+    "url": "https://store.godotengine.org/asset/peter-kish/gloot/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Quest System",
+    "topic": "Плагин",
+    "description": "Квесты на ресурсах Godot · 4.4+",
+    "url": "https://store.godotengine.org/asset/shomy/quest-system/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Dialogue Manager",
+    "topic": "Плагин",
+    "description": "Диалоги с развилками · 4.6+",
+    "url": "https://store.godotengine.org/asset/nathanhoad/dialogue-manager/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Save System",
+    "topic": "Код",
+    "description": "Сохранения в JSON · 4.7.2+",
+    "url": "https://store.godotengine.org/asset/codingquests/save-system/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Terrain3D",
+    "topic": "Плагин",
+    "description": "Рельеф больших карт · выбрать сборку под движок и ОС",
+    "url": "https://store.godotengine.org/asset/tokisangames/terrain3d/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "ProtonScatter",
+    "topic": "Плагин",
+    "description": "Процедурная расстановка объектов · 4.4+",
+    "url": "https://store.godotengine.org/asset/hungryproton/protonscatter/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Sky3D",
+    "topic": "Плагин",
+    "description": "Небо, туман и цикл суток · 4.3+",
+    "url": "https://store.godotengine.org/asset/tokisangames/sky3d/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "SimpleGrassTextured",
+    "topic": "Плагин",
+    "description": "Трава и растения · 4.0+",
+    "url": "https://store.godotengine.org/asset/icterusgames/simplegrasstextured/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Godot Asset Placer",
+    "topic": "Плагин",
+    "description": "Ручная расстановка моделей с предпросмотром · 4.4+",
+    "url": "https://store.godotengine.org/asset/levinzonr/godot-asset-placer/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Asset Placer with Physics",
+    "topic": "Плагин",
+    "description": "Размещение объектов с физикой · 4.4+",
+    "url": "https://store.godotengine.org/asset/camperotactico/asset-placer-with-physics/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Fantasy Props MEGAKIT · Standard",
+    "topic": "Модели",
+    "description": "Часть коллекции, без проекта Godot · CC0",
+    "url": "https://store.godotengine.org/asset/quaternius/fantasy-props-megakit/",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Low Poly Medieval Props",
+    "topic": "Модели",
+    "description": "Оружие и реквизит в GLB · MIT",
+    "url": "https://store.godotengine.org/asset/brol-game-studio/low-poly-basic-medieval-props/",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Universal Animation Library · Standard",
+    "topic": "Анимация",
+    "description": "Передвижение и бой · CC0",
+    "url": "https://quaternius.itch.io/universal-animation-library",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Universal Animation Library 2 · Standard",
+    "topic": "Анимация",
+    "description": "Комбо, паркур и другие действия · CC0",
+    "url": "https://quaternius.itch.io/universal-animation-library-2",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Cosindra · Combat Animations",
+    "topic": "Анимация",
+    "description": "20 движений, GLB и FBX для скелета Manny",
+    "url": "https://cosindra.itch.io/free-combat-animations-ue5-manny",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Cosindra · Hit Reaction & Death",
+    "topic": "Анимация",
+    "description": "20 реакций и падений для Manny",
+    "url": "https://cosindra.itch.io/free-hit-reaction-death-animations-ue5",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Physical Hit Reactions Lite",
+    "topic": "Код",
+    "description": "Отклонение костей при попадании · 4.4+",
+    "url": "https://dangalg.itch.io/physical-hit-reactions-lite-godot",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Emberset Combat · Sample",
+    "topic": "Эффекты",
+    "description": "9 сцен без звука · 4.3+",
+    "url": "https://jv18creator.itch.io/emberset-combat",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Hit & Impact VFX + SFX · Sampler",
+    "topic": "Эффекты",
+    "description": "6 эффектов со звуком · 4.4+ · CC0",
+    "url": "https://squigglyfish.itch.io/godot-hit-impact-vfx-sfx-sampler",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Obssidian Free Anime Combat VFX",
+    "topic": "Эффекты",
+    "description": "5 магических атак · проверено автором на 4.7.1 Mobile/Vulkan",
+    "url": "https://obssidian-art.itch.io/five-original-3d-attacks-free-for-your-next-godot-game",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "EDGEFLUX Lite",
+    "topic": "Эффекты",
+    "description": "След меча, взмах и искры · 4.4+ · MIT",
+    "url": "https://gennai.itch.io/edgeflux-lite",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Spell & Steel Lite",
+    "topic": "Аудио",
+    "description": "69 звуков в WAV и OGG · выбрать ZIP",
+    "url": "https://rasterloom.itch.io/spell-and-steel-lite",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "HITSTOP Vol. 3 · Free Lite",
+    "topic": "Аудио",
+    "description": "20 звуков защиты и парирования",
+    "url": "https://yetiancai.itch.io/hitstop-vol3-block-guard-parry-free-lite",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "HITSTOP Vol. 2 · Free Lite",
+    "topic": "Аудио",
+    "description": "12 звуков взмахов и критических ударов",
+    "url": "https://yetiancai.itch.io/hitstop-slash-crit-juice-vol2-free-lite",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Godot Audio Manager",
+    "topic": "Плагин",
+    "description": "Управление музыкой и звуками · 4.5–4.7",
+    "url": "https://store.godotengine.org/asset/saulo-souza/godot-audio-manager/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Phantom Camera",
+    "topic": "Плагин",
+    "description": "Камеры 2D и 3D · 4.4.1+",
+    "url": "https://store.godotengine.org/asset/ramokz/phantom-camera/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Maaack’s Menus Template",
+    "topic": "Проект",
+    "description": "Главное меню, титры и настройки · 4.4+",
+    "url": "https://store.godotengine.org/asset/maaack/maaacks-menus-template/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Controller Icons",
+    "topic": "Плагин",
+    "description": "Смена подсказок при переходе с клавиатуры на геймпад · 4.1.2+",
+    "url": "https://store.godotengine.org/asset/rsubtil/controller-icons/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Asynchronous Scene Loader",
+    "topic": "Плагин",
+    "description": "Фоновая загрузка уровней и переходы · 4.5+",
+    "url": "https://store.godotengine.org/asset/eitanbariboa/asynchronous-scene-loader/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "GdUnit4",
+    "topic": "Плагин",
+    "description": "Тестирование кода и сцен · 4.5–4.7.x",
+    "url": "https://store.godotengine.org/asset/mikeschulze/gdunit4-unit-testing-framework/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Debug Drawer",
+    "topic": "Плагин",
+    "description": "Отладочные 3D-фигуры · 4.7+",
+    "url": "https://store.godotengine.org/asset/flown/debug-drawer/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Asset Manager",
+    "topic": "Плагин",
+    "description": "Поиск и импорт из внешней библиотеки · по описанию 4.6.3+",
+    "url": "https://store.godotengine.org/asset/shane-abraham/asset-manager/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney FPS Starter Kit",
+    "topic": "Проект",
+    "description": "Шутер от первого лица · 4.6+",
+    "url": "https://store.godotengine.org/asset/kenney/starter-kit-first-person-shooter/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney Racing Starter Kit",
+    "topic": "Проект",
+    "description": "Гонки, машины и трассы · 4.6+",
+    "url": "https://store.godotengine.org/asset/kenney/starter-kit-racing/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Simple FPS Weapon System",
+    "topic": "Проект",
+    "description": "Оружие и тестовый полигон · 4.4–4.7.x",
+    "url": "https://store.godotengine.org/asset/jeheno/simple-fps-weapon-system/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Platformer Controller",
+    "topic": "Код",
+    "description": "2D-прыжки, рывки и скольжение по стенам · 4.6–4.8.x",
+    "url": "https://store.godotengine.org/asset/codingquests/platformer-controller/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Prototype Textures",
+    "topic": "Текстуры",
+    "description": "75 файлов для разметки и проверки масштаба · CC0",
+    "url": "https://kenney.nl/assets/prototype-textures",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Modular Dungeon Kit",
+    "topic": "Модели",
+    "description": "40 файлов для сборки подземелий · CC0",
+    "url": "https://kenney.nl/assets/modular-dungeon-kit",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Nature Kit",
+    "topic": "Модели",
+    "description": "330 файлов для природы · CC0",
+    "url": "https://kenney.nl/assets/nature-kit",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Mini Dungeon",
+    "topic": "Модели",
+    "description": "30 файлов для компактных 3D-локаций · CC0",
+    "url": "https://kenney.nl/assets/mini-dungeon",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · UI Pack",
+    "topic": "Интерфейс",
+    "description": "430 файлов для меню и кнопок · CC0",
+    "url": "https://kenney.nl/assets/ui-pack",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Input Prompts",
+    "topic": "Интерфейс",
+    "description": "1500 файлов с подсказками управления · CC0",
+    "url": "https://kenney.nl/assets/input-prompts",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Interface Sounds",
+    "topic": "Аудио",
+    "description": "100 файлов для меню · CC0",
+    "url": "https://kenney.nl/assets/interface-sounds",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Impact Sounds",
+    "topic": "Аудио",
+    "description": "130 файлов со звуками столкновений · CC0",
+    "url": "https://kenney.nl/assets/impact-sounds",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Particle Pack",
+    "topic": "Эффекты",
+    "description": "80 файлов для частиц и 2D-эффектов · CC0",
+    "url": "https://kenney.nl/assets/particle-pack",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Kenney · Roguelike/RPG Pack",
+    "topic": "Графика",
+    "description": "1700 файлов для 2D RPG · CC0",
+    "url": "https://kenney.nl/assets/roguelike-rpg-pack",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Poly Haven · HDRIs",
+    "topic": "Каталог",
+    "description": "Панорамы для неба, освещения и отражений · CC0",
+    "url": "https://polyhaven.com/hdris",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Poly Haven · Textures",
+    "topic": "Каталог",
+    "description": "Бесшовные материалы для поверхностей · CC0",
+    "url": "https://polyhaven.com/textures",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Poly Haven · Models",
+    "topic": "Каталог",
+    "description": "Детализированные 3D-объекты · CC0",
+    "url": "https://polyhaven.com/models",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "ambientCG",
+    "topic": "Каталог",
+    "description": "Материалы, модели и HDRI · CC0",
+    "url": "https://ambientcg.com/",
+    "license": "CC0"
+  },
+  {
+    "category": "Godot",
+    "name": "Cyclops Level Builder",
+    "topic": "Плагин",
+    "description": "Черновая геометрия уровней прямо в редакторе · MIT",
+    "url": "https://github.com/blackears/cyclopsLevelBuilder",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Beehave",
+    "topic": "Плагин",
+    "description": "Деревья поведения как альтернатива LimboAI · MIT",
+    "url": "https://github.com/bitbrain/beehave",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Godot State Charts",
+    "topic": "Плагин",
+    "description": "Состояния персонажа, интерфейса и игровых режимов · MIT",
+    "url": "https://github.com/derkork/godot-statecharts",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Spatial Gardener",
+    "topic": "Плагин",
+    "description": "Рисование растительности на 3D-поверхностях · MIT",
+    "url": "https://github.com/dreadpon/godot_spatial_gardener",
+    "license": "MIT"
+  },
+  {
+    "category": "Godot",
+    "name": "Godot Demo Projects",
+    "topic": "Проект",
+    "description": "Официальные примеры · выбрать ветку своей версии",
+    "url": "https://github.com/godotengine/godot-demo-projects",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "GDScript Toolkit",
+    "topic": "Инструмент",
+    "description": "Проверка и форматирование GDScript · Python",
+    "url": "https://github.com/Scony/godot-gdscript-toolkit",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Godot Tools for VS Code",
+    "topic": "Инструмент",
+    "description": "Расширение редактора VS Code для Godot",
+    "url": "https://github.com/godotengine/godot-vscode-plugin",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Godot CI",
+    "topic": "Инструмент",
+    "description": "Автоматизация экспорта через Docker · проверить лимиты облачного сервиса",
+    "url": "https://github.com/abarichello/godot-ci",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Material Maker",
+    "topic": "Программа",
+    "description": "Процедурные материалы и рисование по 3D-моделям",
+    "url": "https://www.materialmaker.org/",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Pixelorama",
+    "topic": "Программа",
+    "description": "Пиксельная графика, тайлы и анимация · скачать из Releases",
+    "url": "https://github.com/Orama-Interactive/Pixelorama",
+    "license": ""
+  },
+  {
+    "category": "Godot",
+    "name": "Audacity",
+    "topic": "Программа",
+    "description": "Монтаж звука, обрезка и подготовка игровых эффектов",
+    "url": "https://www.audacityteam.org/",
+    "license": ""
+  },
+  {
+    "category": "Blender",
+    "name": "Editable Motion Paths",
+    "topic": "Анимация",
+    "description": "Править дугу движения кисти в пространстве. Отдельно следить за кончиком клинка через вспомогательный объект.",
+    "url": "https://extensions.blender.org/add-ons/editable-motion-paths/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "EasyWeight",
+    "topic": "Веса",
+    "description": "Искать ошибочные веса и чистить группы вокруг коленей, где ткань проходила сквозь сапог.",
+    "url": "https://extensions.blender.org/add-ons/easyweight/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "B Onion Skin",
+    "topic": "Анимация",
+    "description": "Наложить соседние позы и проверить силуэт при замахе, контакте и возврате.",
+    "url": "https://extensions.blender.org/add-ons/b-onion-skin/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Motion inspector",
+    "topic": "Анимация",
+    "description": "Сравнить кривые и движение по кадрам. При беге проверять стопу с учётом перемещения героя в Godot.",
+    "url": "https://extensions.blender.org/add-ons/motion-inspector/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Weight Bucket",
+    "topic": "Веса",
+    "description": "Назначить вес целой связной детали лат. На ткани с плавным сгибом использовать кисть.",
+    "url": "https://extensions.blender.org/add-ons/weight-bucket/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Action to Scene Range",
+    "topic": "Анимация",
+    "description": "При смене клипа подстраивать диапазон кадров. Особенно полезно при переходе от короткого бега к длинному ожиданию.",
+    "url": "https://extensions.blender.org/add-ons/action-to-scene-range/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Batch Render Actions",
+    "topic": "Проверка",
+    "description": "Сохранять превью каждого действия отдельно. Сравнить все клипы до и после правок.",
+    "url": "https://extensions.blender.org/add-ons/batch-render-actions/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Anim Offset Pro",
+    "topic": "Анимация",
+    "description": "Скорректировать положение щита сразу в нескольких позах, сохранив ритм атаки.",
+    "url": "https://extensions.blender.org/add-ons/anim-offset-pro/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Retarget",
+    "topic": "Анимация",
+    "description": "Перенести чужую анимацию на копию скелета. Сверить оси, исходную позу и пропорции конечностей.",
+    "url": "https://extensions.blender.org/add-ons/retarget/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Moveset Free",
+    "topic": "Анимация",
+    "description": "55 процедурных движений. Сначала попробовать шаг в сторону и отход назад на манекене, затем вручную сопоставить кости. Готовой дуги меча не обещает.",
+    "url": "https://extensions.blender.org/add-ons/moveset/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "OMI Physics Body glTF Extension",
+    "topic": "Godot",
+    "description": "Проверить перенос примитивов коллизий на тестовом объекте. Исключить двойную коллизию в сцене.",
+    "url": "https://extensions.blender.org/add-ons/omi-physics-body-gltf-extension/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Goblend: Export to Godot",
+    "topic": "Godot",
+    "description": "Экспорт составных уровней. Проверить на копии поляны сохранность материалов и ручных правок Godot.",
+    "url": "https://extensions.blender.org/add-ons/goblend/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "CloudRig",
+    "topic": "Риг",
+    "description": "Строить управляющий скелет для следующего персонажа. Переход на новый риг потребует переноса анимации.",
+    "url": "https://extensions.blender.org/add-ons/cloudrig/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "NK Auto IK",
+    "topic": "Риг",
+    "description": "Прототип фиксации лап. Распознавание нестандартной иерархии персонажа проверить вручную.",
+    "url": "https://extensions.blender.org/add-ons/nk-auto-ik/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Bone Math",
+    "topic": "Риг",
+    "description": "Настроить углы направляющих колена и локтя при инверсной кинематике.",
+    "url": "https://extensions.blender.org/add-ons/bone-math/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Bone Widget",
+    "topic": "Риг",
+    "description": "Сделать заметные контроллеры щита, меча и ступней в Blender.",
+    "url": "https://extensions.blender.org/add-ons/bone-widget/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "FreePicker",
+    "topic": "Риг",
+    "description": "Выбирать кости через отдельную панель, когда они скрыты бронёй.",
+    "url": "https://extensions.blender.org/add-ons/freepicker/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Parent Switch",
+    "topic": "Риг",
+    "description": "Передача предмета из лапы в ножны. Перед экспортом запечь смену родителя в движение.",
+    "url": "https://extensions.blender.org/add-ons/parent-switch/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "PropHandoff",
+    "topic": "Риг",
+    "description": "Альтернатива для перекладывания предмета между лапами. Сравнить с Parent Switch на одном тесте.",
+    "url": "https://extensions.blender.org/add-ons/prop-handoff/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "FK/IK Snapping Tools",
+    "topic": "Риг",
+    "description": "Проверить переход между прямой и обратной кинематикой, если появятся обе цепочки управления.",
+    "url": "https://extensions.blender.org/add-ons/fk-ik-snapping-tools/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Mio3 Copy Weight",
+    "topic": "Веса",
+    "description": "Перенос весов между объектами для сменных деталей костюма.",
+    "url": "https://extensions.blender.org/add-ons/mio3-copy-weight/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Pose Shape Keys",
+    "topic": "Веса",
+    "description": "Корректировать силуэт плеча при поднятом мече. Отдельно проверить управление формой после экспорта.",
+    "url": "https://extensions.blender.org/add-ons/pose-shape-keys/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Corrective Shape Keys",
+    "topic": "Веса",
+    "description": "Создать локальную коррекцию для проблемной позы без полной переделки сетки.",
+    "url": "https://extensions.blender.org/add-ons/corrective-shape-keys/",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Motion Brush",
+    "topic": "Анимация",
+    "description": "Кистью сгладить траекторию. Альтернатива Editable Motion Paths для ручной работы.",
+    "url": "https://extensions.blender.org/add-ons/motion-brush/",
+    "license": "GPL-3.0-or-later · CC0-1.0"
+  },
+  {
+    "category": "Blender",
+    "name": "Bulletproof Retarget",
+    "topic": "Анимация",
+    "description": "Второй кандидат для переноса готовых клипов, если Retarget не справится с исходным скелетом.",
+    "url": "https://extensions.blender.org/add-ons/bulletproof-retarget/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "In-Place Animation Tool",
+    "topic": "Анимация",
+    "description": "Убрать поступательное движение из стороннего бега. Скорость у нас задаёт CharacterBody3D.",
+    "url": "https://extensions.blender.org/add-ons/inplace-anim-tool/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "RootMaker",
+    "topic": "Анимация",
+    "description": "Добавить корневую кость импортированному ригу.",
+    "url": "https://extensions.blender.org/add-ons/root-maker/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "dR Gaitkeeper",
+    "topic": "Анимация",
+    "description": "Эксперименты с походкой новых существ на отдельном риге.",
+    "url": "https://extensions.blender.org/add-ons/gaitkeeper/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "EXea Jiggle",
+    "topic": "Анимация",
+    "description": "Вторичные колебания пера или хвоста. Проверить запекание и отсутствие скачка на стыке цикла.",
+    "url": "https://extensions.blender.org/add-ons/exea-jiggle/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Jiggle Physics",
+    "topic": "Анимация",
+    "description": "Альтернативная физика гибких частей. Не подключать второй симулятор к тем же костям.",
+    "url": "https://extensions.blender.org/add-ons/jiggle-physics/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "NLA Batch Editor",
+    "topic": "Анимация",
+    "description": "Пакетно менять полосы NLA при сборке длинных связок.",
+    "url": "https://extensions.blender.org/add-ons/nla-batch-editor/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Remove Static FCurves",
+    "topic": "Анимация",
+    "description": "Чистить лишние каналы только на копии. Сравнить исходную позу и границы клипа.",
+    "url": "https://extensions.blender.org/add-ons/remove-static-fcurves/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "BBone to Bones",
+    "topic": "Godot",
+    "description": "Подготовить изгибающиеся кости к экспорту обычной цепью. Для текущих жёстких сегментов не требуется.",
+    "url": "https://extensions.blender.org/add-ons/bbone-to-bones/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "glTF: Bezier Curves to Godot Path3D",
+    "topic": "Godot",
+    "description": "Перенести кривую маршрута патруля в Path3D. Логику движения задавать в Godot.",
+    "url": "https://extensions.blender.org/add-ons/godot-path3d-export/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "ACT: Game Asset Creation Toolset",
+    "topic": "Godot",
+    "description": "Пакетная подготовка простых игровых предметов, контроль масштаба и точки опоры.",
+    "url": "https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "LODGen",
+    "topic": "Godot",
+    "description": "Ручные уровни детализации для исключений. Сначала сравнить с автоматическими LOD Godot.",
+    "url": "https://extensions.blender.org/add-ons/lod-gen/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "OpenVAT",
+    "topic": "Godot",
+    "description": "Запечь движение меша в текстуры для массовых эффектов. В Godot понадобится соответствующий шейдер.",
+    "url": "https://extensions.blender.org/add-ons/openvat/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "PolyQuilt Retopology Tool",
+    "topic": "Сетка",
+    "description": "Вручную построить петли вокруг локтей и коленей поверх результата Hunyuan3D.",
+    "url": "https://extensions.blender.org/add-ons/polyquilt-fork/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "TopoPot - Retopology Tool",
+    "topic": "Сетка",
+    "description": "Ещё один вариант ручной ретопологии. Сравнить работу на одном наплечнике.",
+    "url": "https://extensions.blender.org/add-ons/topopot-retopo-tool/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "LoopTools",
+    "topic": "Сетка",
+    "description": "Выровнять кольца и промежутки на ободе щита, шлеме и рукояти.",
+    "url": "https://extensions.blender.org/add-ons/looptools/",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "F2",
+    "topic": "Сетка",
+    "description": "Быстро достроить небольшие отверстия при ручной ретопологии.",
+    "url": "https://extensions.blender.org/add-ons/f2/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "EdgeFlow",
+    "topic": "Сетка",
+    "description": "Подогнать новую петлю под кривизну шлема.",
+    "url": "https://extensions.blender.org/add-ons/edgeflow/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Bool Tool",
+    "topic": "Сетка",
+    "description": "Вырезать проёмы и пазы в жёстких деталях сундука. После вычитания проверить нормали.",
+    "url": "https://extensions.blender.org/add-ons/bool-tool/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Mio3 UV",
+    "topic": "UV и материалы",
+    "description": "Упростить правку UV деталей брони и ткани.",
+    "url": "https://extensions.blender.org/add-ons/mio3-uv/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Texel Density Checker",
+    "topic": "UV и материалы",
+    "description": "Согласовать детализацию ткани и металла на одном атласе.",
+    "url": "https://extensions.blender.org/add-ons/texel-density-checker/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Zen UV Checker",
+    "topic": "UV и материалы",
+    "description": "Проверить вытяжение текстур на ушах и плаще по контрольной сетке.",
+    "url": "https://extensions.blender.org/add-ons/zenuvchecker/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Ucupaint",
+    "topic": "UV и материалы",
+    "description": "Рисовать потёртости, орнаменты и маски слоями. Для игры вывести обычные карты.",
+    "url": "https://extensions.blender.org/add-ons/ucupaint/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Mat-Baker",
+    "topic": "UV и материалы",
+    "description": "Перенести процедурные материалы в PBR-карты для GLB.",
+    "url": "https://extensions.blender.org/add-ons/mat-baker/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Bake Preflight",
+    "topic": "UV и материалы",
+    "description": "Проверить настройки перед длительным запеканием.",
+    "url": "https://extensions.blender.org/add-ons/bake-preflight/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Bake To Single Material",
+    "topic": "UV и материалы",
+    "description": "Попробовать объединение материалов на копии. Сохранить различия металла, ткани и прозрачных элементов.",
+    "url": "https://extensions.blender.org/add-ons/bake-to-single-material/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Beyond Channel Packer",
+    "topic": "UV и материалы",
+    "description": "Собрать ORM с окклюзией в R, шероховатостью в G и металличностью в B.",
+    "url": "https://extensions.blender.org/add-ons/beyond-channel-packer/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Material Utilities",
+    "topic": "UV и материалы",
+    "description": "Упорядочить назначения материалов и найти дубли до объединения.",
+    "url": "https://extensions.blender.org/add-ons/material-utilities/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "A.N.T.Landscape",
+    "topic": "Окружение",
+    "description": "Черновой рельеф лесной арены. Подготовить отдельно упрощённую коллизию.",
+    "url": "https://extensions.blender.org/add-ons/antlandscape/",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Scatter Objects",
+    "topic": "Окружение",
+    "description": "Расставить траву и камни. Сравнить экспорт с MultiMesh в Godot.",
+    "url": "https://extensions.blender.org/add-ons/scatter-objects/",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Anim Reviewer",
+    "topic": "Проверка",
+    "description": "Быстрый просмотр движения до финального рендера.",
+    "url": "https://extensions.blender.org/add-ons/anim-reviewer/",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "Turnaround Camera",
+    "topic": "Проверка",
+    "description": "Проверить силуэт брони и плаща со всех сторон.",
+    "url": "https://extensions.blender.org/add-ons/turnaround-camera/",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "category": "Blender",
+    "name": "AnimAide • fork maneerat3d",
+    "topic": "Анимация",
+    "description": "Инструменты кривых и смещений. Сравнить с Anim Offset Pro, лицензию форка уточнить.",
+    "url": "https://github.com/maneerat3d/animaide",
+    "license": ""
+  },
+  {
+    "category": "Blender",
+    "name": "Simple Collider",
+    "topic": "Godot",
+    "description": "Примитивы и выпуклые коллайдеры. Проверить соглашения об именах и результат импорта GLB.",
+    "url": "https://github.com/Weisl/simple_collider",
+    "license": "GPL-3.0"
+  },
+  {
+    "category": "Blender",
+    "name": "ReQuad",
+    "topic": "Сетка",
+    "description": "Автоматическая ретопология заготовок Hunyuan3D. Внешний вычислительный компонент, проверить его лицензию и сборку для Windows. Петли суставов дорабатывать вручную.",
+    "url": "https://github.com/mlstr0m/requad",
+    "license": "GPL-3.0"
+  },
+  {
+    "category": "Blender",
+    "name": "BLeSS",
+    "topic": "Godot",
+    "description": "Редактор уровня под Godot внутри Blender. Оценивать вместе с компонентом для движка на отдельной сцене.",
+    "url": "https://github.com/gd-3d/bless",
+    "license": "MIT"
+  },
+  {
+    "category": "Blender",
+    "name": "SpringMagic",
+    "topic": "Анимация",
+    "description": "Пружины и ветер для цепочек. Сначала уточнить лицензию кода и проверить запекание хвоста.",
+    "url": "https://github.com/kimss2x/SpringMagic",
+    "license": ""
+  },
+  {
+    "category": "Blender",
+    "name": "Animation Layers for Blender",
+    "topic": "Анимация",
+    "description": "Слои поверх NLA для независимой коррекции щита. Версию API для действий Blender 5 проверить на копии.",
+    "url": "https://github.com/evilmushroom/Animation-Layers-for-Blender",
+    "license": "GPL-3.0"
+  },
+  {
+    "category": "Blender",
+    "name": "HairNet",
+    "topic": "Сетка",
+    "description": "Направляющие волос из геометрии. Для игрового меха потребуется отдельное представление в движке.",
+    "url": "https://github.com/Jandals/HairNet",
+    "license": ""
+  },
+  {
+    "category": "Blender",
+    "name": "Blendkit",
+    "topic": "UV и материалы",
+    "description": "Расширение открытое. В библиотеке есть платный контент, право использования проверять для каждого ассета.",
+    "url": "https://github.com/BlenderKit/Blendkit",
+    "license": "GPL-2.0"
+  },
+  {
+    "category": "Blender",
+    "name": "Wiggle 2 • оригинал",
+    "topic": "Анимация",
+    "description": "Старый исходный проект. Не путать с форками в Extensions. Для новой версии Blender сначала проверить актуальную альтернативу.",
+    "url": "https://github.com/shteeve3d/blender-wiggle-2",
+    "license": "GPL-3.0"
+  },
+  {
+    "category": "Blender",
+    "name": "TexTools",
+    "topic": "UV и материалы",
+    "description": "Известный UV-набор. Исходный репозиторий давно не обновлялся, для 5.3 сначала пробовать Mio3 UV.",
+    "url": "https://github.com/franMarz/TexTools-Blender",
+    "license": ""
+  },
+  {
+    "category": "Blender",
+    "name": "Rokoko Studio Live",
+    "topic": "Анимация",
+    "description": "Перенос захвата движения. Проверить доступ к сервисам Rokoko и лицензию исходного клипа отдельно.",
+    "url": "https://github.com/Rokoko/rokoko-studio-live-blender",
+    "license": "LGPL-3.0"
+  },
+  {
+    "category": "Blender",
+    "name": "Blender-Godot Pipeline",
+    "topic": "Godot",
+    "description": "Сложные сцены, коллизии, материалы и MultiMesh. Уточнить стоимость обеих частей и совместимость с 5.3 перед выбором.",
+    "url": "https://store.godotengine.org/asset/michael-jared/blender-godot-pipeline/",
+    "license": "Условия у автора"
+  },
+  {
+    "category": "Blender",
+    "name": "Auto-Rig Pro",
+    "topic": "Риг · Paid",
+    "description": "Платная альтернатива для потока разных персонажей, переноса клипов и экспорта под движки. На одном готовом герое сначала использовать штатные средства.",
+    "url": "https://superhivemarket.com/products/auto-rig-pro",
+    "license": "Условия у автора"
+  },
+  {
+    "category": "Blender",
+    "name": "Rigify",
+    "topic": "Риг",
+    "description": "Сконструировать управляющий риг на копии следующего героя.",
+    "url": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/introduction.html",
+    "license": "В составе Blender"
+  },
+  {
+    "category": "Blender",
+    "name": "Pose Library",
+    "topic": "Анимация",
+    "description": "Хранить ключевые позы замаха и защиты.",
+    "url": "https://docs.blender.org/manual/en/latest/animation/armatures/posing/editing/pose_library.html",
+    "license": "В составе Blender"
+  },
+  {
+    "category": "Blender",
+    "name": "Node Wrangler",
+    "topic": "UV и материалы",
+    "description": "Ускорить подключение PBR-текстур.",
+    "url": "https://docs.blender.org/manual/en/latest/addons/node/node_wrangler.html",
+    "license": "В составе Blender"
+  },
+  {
+    "category": "Blender",
+    "name": "glTF 2.0",
+    "topic": "Godot",
+    "description": "Основной экспорт GLB для игровых моделей. Сначала проверить клипы через него.",
+    "url": "https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html",
+    "license": "В составе Blender"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-gdscript",
+    "topic": "Godot",
+    "description": "Типы, синтаксис и ошибки GDScript",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-nodes-scenes",
+    "topic": "Godot",
+    "description": "Структура сцен, узлы и создание экземпляров",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-nodes-scenes",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-signals-groups",
+    "topic": "Godot",
+    "description": "Сигналы урона, события и группы",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-signals-groups",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-3d-essentials",
+    "topic": "Godot",
+    "description": "Камера, свет, окружение и координаты",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-3d-essentials",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-physics",
+    "topic": "Godot",
+    "description": "Слои, маски, лучи и зоны попаданий",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-physics",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-animation",
+    "topic": "Godot",
+    "description": "AnimationTree и переходы между движениями",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-animation",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-shaders",
+    "topic": "Godot",
+    "description": "Материалы и визуальные эффекты",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-shaders",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-gdscript-headless-testing",
+    "topic": "Godot",
+    "description": "Автотесты без окна и проверка кода возврата",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript-headless-testing",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-combat-system",
+    "topic": "Godot",
+    "description": "Расчёт урона и интервалы неуязвимости",
+    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-combat-system",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-inventory-system",
+    "topic": "Godot",
+    "description": "Слоты, стопки предметов и перетаскивание",
+    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-inventory-system",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "godot-verify",
+    "topic": "Godot",
+    "description": "Проверка скриптов, сцен и журналов движка",
+    "url": "https://github.com/ziva-sh/godot-skills/tree/main/skills/godot-verify",
+    "license": ""
+  },
+  {
+    "category": "Skills",
+    "name": "blender-core",
+    "topic": "EL4CTEO",
+    "description": "Запуск Blender через командную строку или MCP. Общая основа скриптов EL4CTEO.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-core",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-animation",
+    "topic": "EL4CTEO",
+    "description": "Проверить шов бега Run, рывки скорости и запекание клипов. Скольжение стоп дополнительно оценивать на движущемся персонаже.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-animation",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-character-rigging",
+    "topic": "EL4CTEO",
+    "description": "Проверить скелет персонажа и деформации при сильных сгибах коленей и локтей.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-character-rigging",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-clothing",
+    "topic": "EL4CTEO",
+    "description": "Найти места, где ткань проходит сквозь сапоги и броню при атаке и беге.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-clothing",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-asset-qa",
+    "topic": "EL4CTEO",
+    "description": "Выявить оторванные детали, ошибки нормалей, весов и текстур. Сохранить контрольные ракурсы.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-asset-qa",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-export-pipelines",
+    "topic": "EL4CTEO",
+    "description": "Проверить экспорт GLB и сравнить новый импорт с оригиналом. Следить за клипами и масштабом.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-export-pipelines",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "game-feel",
+    "topic": "gamedev-skills",
+    "description": "Настроить отдачу, короткую паузу и реакцию на удар.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-feel",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "camera-systems",
+    "topic": "gamedev-skills",
+    "description": "Сгладить переход камеры между знакомством с героем и боем. Проверить обзор возле деревьев.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/camera-systems",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "ai-behavior-trees-utility-ai",
+    "topic": "gamedev-skills",
+    "description": "Развести роли стражей, добавить обход, ожидание и выбор момента атаки.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-core",
+    "topic": "EL4CTEO",
+    "description": "Сверять API с локальным движком и проверять проект без окна. Для Godot 4.8 брать актуальный набор, для 4.7.2 — v1.1.2.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-core",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-navigation-ai",
+    "topic": "EL4CTEO",
+    "description": "Навигация противников, препятствия и реакция на героя.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-navigation-ai",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-testing-debug",
+    "topic": "EL4CTEO",
+    "description": "Воспроизводить регрессии урона, блока, победы, поражения и перезапуска.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-testing-debug",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "animation-quality-gate",
+    "topic": "roble3",
+    "description": "Сравнивать кадры до и после правок. Учитывать зависимости от соседних папок RobLe3 и доступных MCP-инструментов.",
+    "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "reference-to-3d",
+    "topic": "roble3",
+    "description": "Планировать новую модель по рисунку персонажа. Проверять форму с нескольких сторон.",
+    "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "multiview-fit-loop",
+    "topic": "roble3",
+    "description": "Сравнивать характерные точки модели с согласованными видами спереди и сбоку.",
+    "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/multiview-fit-loop",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-game-optimization",
+    "topic": "EL4CTEO",
+    "description": "Снижать сложность модели без потери силуэта, проверять материалы и детализацию на игровой дистанции.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-game-optimization",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-retopology-uv",
+    "topic": "EL4CTEO",
+    "description": "Доработать сетку из Hunyuan3D, петли сгибов и UV-развёртку.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-retopology-uv",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-pbr-materials",
+    "topic": "EL4CTEO",
+    "description": "Разделить отклик стали, кожи, ткани и дерева на свет.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-pbr-materials",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-texture-baking",
+    "topic": "EL4CTEO",
+    "description": "Перенести сложные материалы на текстуры для игры.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-texture-baking",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-stylized-npr",
+    "topic": "EL4CTEO",
+    "description": "Согласовать стилизацию персонажа, противников и окружения. Отдельно проверить реализацию шейдеров в Godot.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-stylized-npr",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-facial-shapekeys",
+    "topic": "EL4CTEO",
+    "description": "Подготовить моргание и выражения мордочки.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-facial-shapekeys",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-environment-kits",
+    "topic": "EL4CTEO",
+    "description": "Создать модульные наборы леса и построек.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-environment-kits",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-pipeline-automation",
+    "topic": "EL4CTEO",
+    "description": "Организовать пакетный экспорт с проверками и журналом ошибок.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-pipeline-automation",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "blender-geometry-nodes",
+    "topic": "EL4CTEO",
+    "description": "Генерировать вариации растительности и декора.",
+    "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-geometry-nodes",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-performance",
+    "topic": "EL4CTEO",
+    "description": "Замерять процессорную и графическую нагрузку при увеличении количества врагов.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-performance",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-audio",
+    "topic": "EL4CTEO",
+    "description": "Настроить звуковые шины, громкость и пространственные эффекты.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-audio",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-input",
+    "topic": "EL4CTEO",
+    "description": "Настроить переназначение клавиш и поддержку геймпада.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-input",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-export-platforms",
+    "topic": "EL4CTEO",
+    "description": "Проверить экспорт релизной версии и требования целевой платформы.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-export-platforms",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-procedural",
+    "topic": "EL4CTEO",
+    "description": "Воспроизводимо генерировать поляны по начальному числу.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-procedural",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-ui",
+    "topic": "EL4CTEO",
+    "description": "Собрать HUD, меню паузы и навигацию по кнопкам.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-ui",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-shaders-vfx",
+    "topic": "EL4CTEO",
+    "description": "След меча, вспышка блока и затухание эффектов.",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-shaders-vfx",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-resources",
+    "topic": "gamedev-skills",
+    "description": "Вынести параметры мечей и врагов в ресурсы .tres.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-resources",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "level-design",
+    "topic": "gamedev-skills",
+    "description": "Разметить укрытия, подходы врагов и путь к награде.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/level-design",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "game-visuals",
+    "topic": "gamedev-skills",
+    "description": "Проверить цветовую иерархию и читаемость героя на фоне окружения.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-visuals",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "rpg",
+    "topic": "gamedev-skills",
+    "description": "Спроектировать характеристики, развитие и награды.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/genres/rpg",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "save-systems",
+    "topic": "gamedev-skills",
+    "description": "Сохранения, версии формата и восстановление после ошибки.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/save-systems",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "game-loop",
+    "topic": "gamedev-skills",
+    "description": "Организовать итерации разработки, запуска, оценки игры и доработки.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/game-loop",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "audio-design",
+    "topic": "gamedev-skills",
+    "description": "Составить звуковой план и отличить промах от попадания и блока.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/audio-design",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "game-ui-ux",
+    "topic": "gamedev-skills",
+    "description": "Разделить важные предупреждения и второстепенные подсказки.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-ui-ux",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "creating-godot-procedural-audio",
+    "topic": "abagames",
+    "description": "Синтез звуков прямо в Godot. Сравнить с готовыми записями ударов.",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/creating-godot-procedural-audio",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "evaluating-gameplay-balance",
+    "topic": "abagames",
+    "description": "Сопоставить стили игры, длительность боёв, урон и частоту поражений.",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/evaluating-gameplay-balance",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "auditing-game-screen-readability",
+    "topic": "abagames",
+    "description": "Оценить, видны ли атаки и зоны опасности на реальном размере экрана.",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/auditing-game-screen-readability",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "implementing-gameplay-invariants",
+    "topic": "abagames",
+    "description": "Формализовать правила. Например, одна атака не наносит одной цели двойной урон.",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/implementing-gameplay-invariants",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "itch-publish",
+    "topic": "gamedev-skills",
+    "description": "Подготовить страницу и пакет для itch.io. Публикация требует отдельного решения.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/itch-publish",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "steam-publish",
+    "topic": "gamedev-skills",
+    "description": "Составить план подготовки сборки и страницы Steam.",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/steam-publish",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "game-graphics",
+    "topic": "Community",
+    "description": "Разработка визуального стиля и тайлов",
+    "url": "https://github.com/fenre/skills/tree/e8371e9493c3acf6ac4b35e5f65f4c4ac4d68fcc/game-graphics",
+    "license": "Apache-2.0"
+  },
+  {
+    "category": "Skills",
+    "name": "building-era-authentic-game-audio",
+    "topic": "Community",
+    "description": "Звук в стилистике выбранной эпохи",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/building-era-authentic-game-audio",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "designing-retro-arcade-sound-kits",
+    "topic": "Community",
+    "description": "Наборы эффектов для аркад",
+    "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/designing-retro-arcade-sound-kits",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "sound",
+    "topic": "Community",
+    "description": "Локальный синтез и анализ звука",
+    "url": "https://github.com/ruminoob/sound-skill/tree/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/sound",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "music-gen",
+    "topic": "Community",
+    "description": "MIDI и рендер музыки",
+    "url": "https://github.com/sirruf/music-gen-skill/tree/a025267abd8b669035695f60ff22b54fc71c1362",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-concept",
+    "topic": "Included",
+    "description": "Подготовка локального концепта персонажа или предмета для Hunyuan3D через SDXL и ComfyUI.",
+    "url": "skills/acorn-concept",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-music",
+    "topic": "Included",
+    "description": "Локальный синтез музыкальной петли, подбор темпа и проверка стыка в Godot.",
+    "url": "skills/acorn-music",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-sfx",
+    "topic": "Included",
+    "description": "Создание локальных WAV для взмаха, попадания и подбора предмета без моделей.",
+    "url": "skills/acorn-sfx",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-texture",
+    "topic": "Included",
+    "description": "Локальное создание бесшовной древесины и проверка карт материала для Blender и Godot.",
+    "url": "skills/acorn-texture",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-hunyuan3d-local",
+    "topic": "Included",
+    "description": "Создание геометрии из PNG через локальный ComfyUI и Hunyuan3D 2.0.",
+    "url": "skills/acorn-hunyuan3d-local",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "acorn-blender-review",
+    "topic": "Included",
+    "description": "Проверка игровой модели Blender перед экспортом в Godot.",
+    "url": "skills/acorn-blender-review",
+    "license": "MIT"
+  },
+  {
+    "category": "Tools",
+    "name": "Khronos glTF Validator",
+    "topic": "Pipeline",
+    "description": "Проверка glTF и GLB на ошибки формата",
+    "url": "https://github.com/KhronosGroup/glTF-Validator",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "glTF Transform",
+    "topic": "Pipeline",
+    "description": "Анализ и оптимизация геометрии и текстур из командной строки",
+    "url": "https://gltf-transform.dev/cli",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Шаблоны экспорта Godot",
+    "topic": "Pipeline",
+    "description": "Сборка игры под целевую платформу",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/export/exporting_projects.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Godot 4.8 downloads",
+    "topic": "Pipeline",
+    "description": "Редактор и шаблоны экспорта одной версии",
+    "url": "https://godotengine.org/download/archive/4.8-stable/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Godot Profiler",
+    "topic": "Pipeline",
+    "description": "Поиск дорогих вызовов в игровом кадре",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/scripting/debug/the_profiler.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "RenderDoc",
+    "topic": "Pipeline",
+    "description": "Анализ отрисовки кадра и вызовов GPU",
+    "url": "https://renderdoc.org/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Автоматические LOD Godot",
+    "topic": "Pipeline",
+    "description": "Уровни детализации импортируемых моделей",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/3d/mesh_lod.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "FreeMoCap",
+    "topic": "Pipeline",
+    "description": "Захват движения с камер",
+    "url": "https://docs.freemocap.org/about/about-us/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "TwoBoneIK3D",
+    "topic": "Pipeline",
+    "description": "Обратная кинематика для конечностей",
+    "url": "https://docs.godotengine.org/en/4.8/classes/class_twoboneik3d.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "SpringBoneSimulator3D",
+    "topic": "Pipeline",
+    "description": "Вторичное движение цепочек костей",
+    "url": "https://docs.godotengine.org/en/4.8/classes/class_springbonesimulator3d.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "LookAtModifier3D",
+    "topic": "Pipeline",
+    "description": "Наведение кости на цель",
+    "url": "https://docs.godotengine.org/en/4.8/classes/class_lookatmodifier3d.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Movie Maker в Godot",
+    "topic": "Pipeline",
+    "description": "Запись кадров из движка",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/animation/creating_movies.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Krita",
+    "topic": "Pipeline",
+    "description": "Рисование и доработка концептов",
+    "url": "https://krita.org/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Krita AI Diffusion",
+    "topic": "Pipeline",
+    "description": "Локальная генерация и дорисовка в Krita",
+    "url": "https://github.com/Acly/krita-ai-diffusion",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Суффиксы импорта Godot",
+    "topic": "Pipeline",
+    "description": "Имена узлов для настройки импорта",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Скрипт после импорта",
+    "topic": "Pipeline",
+    "description": "Автоматическая обработка импортированной сцены",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Псевдолокализация Godot",
+    "topic": "Pipeline",
+    "description": "Проверка интерфейса на длинных переводах",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/i18n/pseudolocalization.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Git и Git LFS для Godot",
+    "topic": "Pipeline",
+    "description": "Контроль версий игровых проектов",
+    "url": "https://docs.godotengine.org/en/4.8/tutorials/best_practices/version_control_systems.html",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "restic",
+    "topic": "Pipeline",
+    "description": "Резервные копии рабочих файлов",
+    "url": "https://restic.net/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Python 3",
+    "topic": "Creative",
+    "description": "Интерпретатор для скриптов под Windows",
+    "url": "https://www.python.org/downloads/windows/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Krita downloads",
+    "topic": "Creative",
+    "description": "Установщики графического редактора",
+    "url": "https://krita.org/en/download/",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ComfyUI",
+    "topic": "Creative",
+    "description": "Локальный запуск графов генерации",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "SDXL Base 1.0",
+    "topic": "Creative",
+    "description": "Базовая модель для концептов и материалов",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "FLUX.1-schnell",
+    "topic": "Creative",
+    "description": "Альтернативная модель генерации изображений",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Material Maker",
+    "topic": "Creative",
+    "description": "Редактор процедурных материалов и его исходники",
+    "url": "https://github.com/RodZill4/material-maker",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Stable Audio Open 1.0",
+    "topic": "Creative",
+    "description": "Генерация звуков по тексту",
+    "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "stable-audio-tools",
+    "topic": "Creative",
+    "description": "Код для локального синтеза аудио",
+    "url": "https://github.com/Stability-AI/stable-audio-tools",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Stable Audio Open license",
+    "topic": "Creative",
+    "description": "Условия использования весов Stable Audio",
+    "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "LMMS",
+    "topic": "Creative",
+    "description": "Аранжировка и сведение",
+    "url": "https://github.com/LMMS/lmms",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "FluidSynth",
+    "topic": "Creative",
+    "description": "Рендер MIDI с банком SoundFont",
+    "url": "https://github.com/FluidSynth/fluidsynth",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ACE-Step 1.5",
+    "topic": "Creative",
+    "description": "Локальная генерация музыки",
+    "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ACE-Step weights",
+    "topic": "Creative",
+    "description": "Веса для ACE-Step",
+    "url": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ACE-Step skill",
+    "topic": "Creative",
+    "description": "Управление генерацией треков",
+    "url": "https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ACE-Step songwriting",
+    "topic": "Creative",
+    "description": "Создание структуры песни",
+    "url": "https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep-songwriting",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Forge Texture",
+    "topic": "Creative",
+    "description": "Подготовка игровых текстур",
+    "url": "https://github.com/luminary19/atelier/tree/main/skills/forge-texture",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Material Maker skill",
+    "topic": "Creative",
+    "description": "Построение графов материалов",
+    "url": "https://github.com/mulosbron/game-dev-skills/tree/main/skills/material-maker",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ComfyUI Workflow Runner",
+    "topic": "Creative",
+    "description": "Работа с локальным процессом ComfyUI",
+    "url": "https://github.com/budihartono/skill-comfyui-workflow-runner",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Git",
+    "topic": "3D",
+    "description": "Установщик Git для Windows",
+    "url": "https://git-scm.com/download/win",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Hunyuan3D 2.0",
+    "topic": "3D",
+    "description": "Веса для генерации геометрии",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "VAST-AI-Research/TripoSR",
+    "topic": "3D",
+    "description": "Реконструкция модели по одному изображению",
+    "url": "https://github.com/VAST-AI-Research/TripoSR",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Веса TripoSR 1,68 ГБ",
+    "topic": "3D",
+    "description": "Модель для локального TripoSR",
+    "url": "https://huggingface.co/stabilityai/TripoSR",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "ComfyUI-Hunyuan3DWrapper",
+    "topic": "3D",
+    "description": "Hunyuan3D / ComfyUI",
+    "url": "https://github.com/kijai/ComfyUI-Hunyuan3DWrapper/tree/main",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Hunyuan3D-2-1-Wrapper",
+    "topic": "3D",
+    "description": "Hunyuan3D / ComfyUI",
+    "url": "https://github.com/ihmily/Hunyuan3D-2-1-Wrapper/tree/main",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Hunyuan3D-2.1",
+    "topic": "3D",
+    "description": "Hunyuan3D / ComfyUI",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/tree/main",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "Hunyuan3D-2",
+    "topic": "3D",
+    "description": "Hunyuan3D / ComfyUI",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/tree/main",
+    "license": ""
+  },
+  {
+    "category": "Tools",
+    "name": "spinagon/ComfyUI-seamless-tiling",
+    "topic": "Creative",
+    "description": "Бесшовные текстуры",
+    "url": "https://github.com/spinagon/ComfyUI-seamless-tiling/tree/9225ed5d2293c8cad25a11385ffe681e9b349f14",
+    "license": "GPL-3.0"
+  },
+  {
+    "category": "Tools",
+    "name": "chr15m/jsfxr",
+    "topic": "Creative",
+    "description": "Процедурная музыка и эффекты",
+    "url": "https://github.com/chr15m/jsfxr/tree/b7b6aa27d62f8f356db267276bf54b451555c49d",
+    "license": "Unlicense"
+  },
+  {
+    "category": "Tools",
+    "name": "KilledByAPixel/ZzFX",
+    "topic": "Creative",
+    "description": "Процедурная музыка и эффекты",
+    "url": "https://github.com/KilledByAPixel/ZzFX/tree/7e0cd48da2c1cb6b16b4a7ad7e87bf3f0cf321b8",
+    "license": "MIT"
+  },
+  {
+    "category": "Tools",
+    "name": "keithclark/ZzFXM",
+    "topic": "Creative",
+    "description": "Процедурная музыка и эффекты",
+    "url": "https://github.com/keithclark/ZzFXM/tree/cb07fa9ca36aefd67a0c8c656d2958b62f8ed9fe",
+    "license": "MIT"
+  }
+]

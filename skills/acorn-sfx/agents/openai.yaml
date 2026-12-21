@@ -1,0 +1,4 @@
+interface:
+  display_name: "Игровые звуки"
+  short_description: "Звуки меча и награды для Godot"
+  default_prompt: "Используй $acorn-sfx для подготовки игровых ресурсов локально и проверь результат."
