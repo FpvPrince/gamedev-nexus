@@ -5,7 +5,10 @@
     "topic": "Plugin",
     "description": "Build AI behavior trees · 4.6+",
     "url": "https://store.godotengine.org/asset/limbonaut/limboai/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -13,7 +16,10 @@
     "topic": "Plugin",
     "description": "Handle damage, healing and hit detection in 2D and 3D · 4.5+",
     "url": "https://store.godotengine.org/asset/cluttered-code/health-hitboxes-hurtboxes-hitscans/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.5",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -21,7 +27,10 @@
     "topic": "Plugin",
     "description": "Define abilities and activation conditions · 4.4+",
     "url": "https://store.godotengine.org/asset/octod/godot-gameplay-abilities/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -29,7 +38,10 @@
     "topic": "Code",
     "description": "Third-person movement, running and dodge rolls · 4.6+",
     "url": "https://store.godotengine.org/asset/friendlycosmonaut/basic-3d-character-controller/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -37,7 +49,10 @@
     "topic": "Plugin",
     "description": "Manage inventory slots and weight limits · 4.4+",
     "url": "https://store.godotengine.org/asset/peter-kish/gloot/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -45,7 +60,10 @@
     "topic": "Plugin",
     "description": "Build quests with Godot resources · 4.4+",
     "url": "https://store.godotengine.org/asset/shomy/quest-system/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -53,7 +71,10 @@
     "topic": "Plugin",
     "description": "Write branching conversations · 4.6+",
     "url": "https://store.godotengine.org/asset/nathanhoad/dialogue-manager/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -61,7 +82,10 @@
     "topic": "Code",
     "description": "Save game state as JSON · 4.7.2+",
     "url": "https://store.godotengine.org/asset/codingquests/save-system/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.7.2",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -69,7 +93,10 @@
     "topic": "Plugin",
     "description": "Sculpt large terrain maps. Match the build to your engine and OS",
     "url": "https://store.godotengine.org/asset/tokisangames/terrain3d/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.5",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -77,7 +104,10 @@
     "topic": "Plugin",
     "description": "Scatter objects procedurally · 4.4+",
     "url": "https://store.godotengine.org/asset/hungryproton/protonscatter/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -85,7 +115,10 @@
     "topic": "Plugin",
     "description": "Set up skies, fog and a day-night cycle · 4.3+",
     "url": "https://store.godotengine.org/asset/tokisangames/sky3d/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.3",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -93,7 +126,10 @@
     "topic": "Plugin",
     "description": "Add grass and plants · 4.0+",
     "url": "https://store.godotengine.org/asset/icterusgames/simplegrasstextured/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.0",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -101,7 +137,10 @@
     "topic": "Plugin",
     "description": "Preview models before placing them by hand · 4.4+",
     "url": "https://store.godotengine.org/asset/levinzonr/godot-asset-placer/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -109,7 +148,10 @@
     "topic": "Plugin",
     "description": "Use physics to settle props into place · 4.4+",
     "url": "https://store.godotengine.org/asset/camperotactico/asset-placer-with-physics/",
-    "license": ""
+    "license": "Apache-2.0",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -117,7 +159,9 @@
     "topic": "Models",
     "description": "Selected models only. No Godot project included",
     "url": "https://store.godotengine.org/asset/quaternius/fantasy-props-megakit/",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -125,7 +169,9 @@
     "topic": "Models",
     "description": "Weapons and props in GLB format",
     "url": "https://store.godotengine.org/asset/brol-game-studio/low-poly-basic-medieval-props/",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -133,7 +179,9 @@
     "topic": "Animation",
     "description": "Locomotion and combat clips",
     "url": "https://quaternius.itch.io/universal-animation-library",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -141,7 +189,9 @@
     "topic": "Animation",
     "description": "Combos, parkour and other actions",
     "url": "https://quaternius.itch.io/universal-animation-library-2",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -149,7 +199,9 @@
     "topic": "Animation",
     "description": "20 combat clips in GLB and FBX for the Manny skeleton",
     "url": "https://cosindra.itch.io/free-combat-animations-ue5-manny",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -157,7 +209,9 @@
     "topic": "Animation",
     "description": "20 hit reactions and falls for Manny",
     "url": "https://cosindra.itch.io/free-hit-reaction-death-animations-ue5",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -165,7 +219,9 @@
     "topic": "Code",
     "description": "Deflect bones in response to hits · 4.4+",
     "url": "https://dangalg.itch.io/physical-hit-reactions-lite-godot",
-    "license": ""
+    "license": "MIT (code) + CC0 (mannequin)",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -173,7 +229,9 @@
     "topic": "Effects",
     "description": "9 combat scenes without sound · 4.3+",
     "url": "https://jv18creator.itch.io/emberset-combat",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -181,7 +239,9 @@
     "topic": "Effects",
     "description": "6 impact effects with audio · 4.4+",
     "url": "https://squigglyfish.itch.io/godot-hit-impact-vfx-sfx-sampler",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -189,7 +249,9 @@
     "topic": "Effects",
     "description": "5 magic attacks. The author tested them on Godot 4.7.1 Mobile/Vulkan",
     "url": "https://obssidian-art.itch.io/five-original-3d-attacks-free-for-your-next-godot-game",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -197,7 +259,9 @@
     "topic": "Effects",
     "description": "Sword trails, slashes and sparks · 4.4+",
     "url": "https://gennai.itch.io/edgeflux-lite",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -205,7 +269,9 @@
     "topic": "Audio",
     "description": "69 WAV and OGG sounds. Choose the ZIP download",
     "url": "https://rasterloom.itch.io/spell-and-steel-lite",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -213,7 +279,9 @@
     "topic": "Audio",
     "description": "20 block and parry sounds",
     "url": "https://yetiancai.itch.io/hitstop-vol3-block-guard-parry-free-lite",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -221,7 +289,9 @@
     "topic": "Audio",
     "description": "12 swing and critical hit sounds",
     "url": "https://yetiancai.itch.io/hitstop-slash-crit-juice-vol2-free-lite",
-    "license": ""
+    "license": "Custom itch.io terms",
+    "usage": "Commercial · asset terms",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -229,7 +299,10 @@
     "topic": "Plugin",
     "description": "Control music and sound effects · 4.5–4.7",
     "url": "https://store.godotengine.org/asset/saulo-souza/godot-audio-manager/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.5",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -237,7 +310,10 @@
     "topic": "Plugin",
     "description": "Control 2D and 3D cameras · 4.4.1+",
     "url": "https://store.godotengine.org/asset/ramokz/phantom-camera/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4.1",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -245,7 +321,10 @@
     "topic": "Project",
     "description": "Main menu, credits and settings screens · 4.4+",
     "url": "https://store.godotengine.org/asset/maaack/maaacks-menus-template/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -253,7 +332,10 @@
     "topic": "Plugin",
     "description": "Update input prompts when switching between keyboard and gamepad · 4.1.2+",
     "url": "https://store.godotengine.org/asset/rsubtil/controller-icons/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.1.2",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -261,7 +343,10 @@
     "topic": "Plugin",
     "description": "Load levels in the background and manage transitions · 4.5+",
     "url": "https://store.godotengine.org/asset/eitanbariboa/asynchronous-scene-loader/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.5",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -269,7 +354,10 @@
     "topic": "Plugin",
     "description": "Test code and scenes · 4.5–4.7.x",
     "url": "https://store.godotengine.org/asset/mikeschulze/gdunit4-unit-testing-framework/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.5",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -277,7 +365,10 @@
     "topic": "Plugin",
     "description": "Draw 3D shapes for debugging · 4.7+",
     "url": "https://store.godotengine.org/asset/flown/debug-drawer/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.7",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -285,7 +376,10 @@
     "topic": "Plugin",
     "description": "Search and import assets from an external library · listed for Godot 4.6.3+",
     "url": "https://store.godotengine.org/asset/shane-abraham/asset-manager/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6.3",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -293,7 +387,10 @@
     "topic": "Project",
     "description": "First-person shooter starter project · 4.6+",
     "url": "https://store.godotengine.org/asset/kenney/starter-kit-first-person-shooter/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -301,7 +398,10 @@
     "topic": "Project",
     "description": "Racing prototype with cars and tracks · 4.6+",
     "url": "https://store.godotengine.org/asset/kenney/starter-kit-racing/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -309,7 +409,10 @@
     "topic": "Project",
     "description": "Weapons and a test range · 4.4–4.7.x",
     "url": "https://store.godotengine.org/asset/jeheno/simple-fps-weapon-system/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.4",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -317,7 +420,10 @@
     "topic": "Code",
     "description": "2D jumps, dashes and wall slides · 4.6–4.8.x",
     "url": "https://store.godotengine.org/asset/codingquests/platformer-controller/",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.6",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -325,7 +431,9 @@
     "topic": "Textures",
     "description": "75 textures for level blocking and scale checks",
     "url": "https://kenney.nl/assets/prototype-textures",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -333,7 +441,9 @@
     "topic": "Models",
     "description": "40 files for modular dungeons",
     "url": "https://kenney.nl/assets/modular-dungeon-kit",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -341,7 +451,9 @@
     "topic": "Models",
     "description": "330 files for outdoor environments",
     "url": "https://kenney.nl/assets/nature-kit",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -349,7 +461,9 @@
     "topic": "Models",
     "description": "30 files for compact 3D levels",
     "url": "https://kenney.nl/assets/mini-dungeon",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -357,7 +471,9 @@
     "topic": "UI",
     "description": "430 files for menus and buttons",
     "url": "https://kenney.nl/assets/ui-pack",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -365,7 +481,9 @@
     "topic": "UI",
     "description": "1,500 input prompt graphics",
     "url": "https://kenney.nl/assets/input-prompts",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -373,7 +491,9 @@
     "topic": "Audio",
     "description": "100 menu sounds",
     "url": "https://kenney.nl/assets/interface-sounds",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -381,7 +501,9 @@
     "topic": "Audio",
     "description": "130 collision sounds",
     "url": "https://kenney.nl/assets/impact-sounds",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -389,7 +511,9 @@
     "topic": "Effects",
     "description": "80 files for particles and 2D effects",
     "url": "https://kenney.nl/assets/particle-pack",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -397,7 +521,9 @@
     "topic": "Graphics",
     "description": "1,700 files for 2D role-playing games",
     "url": "https://kenney.nl/assets/roguelike-rpg-pack",
-    "license": "CC0"
+    "license": "CC0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -405,7 +531,10 @@
     "topic": "Library",
     "description": "Panoramas for skies, lighting and reflections",
     "url": "https://polyhaven.com/hdris",
-    "license": "CC0"
+    "license": "CC0",
+    "source": "https://polyhaven.com/license",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -413,7 +542,10 @@
     "topic": "Library",
     "description": "Seamless surface materials",
     "url": "https://polyhaven.com/textures",
-    "license": "CC0"
+    "license": "CC0",
+    "source": "https://polyhaven.com/license",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -421,7 +553,10 @@
     "topic": "Library",
     "description": "Detailed 3D props",
     "url": "https://polyhaven.com/models",
-    "license": "CC0"
+    "license": "CC0",
+    "source": "https://polyhaven.com/license",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -429,7 +564,10 @@
     "topic": "Library",
     "description": "Materials, models and HDRIs",
     "url": "https://ambientcg.com/",
-    "license": "CC0"
+    "license": "CC0",
+    "source": "https://docs.ambientcg.com/license/",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -437,7 +575,9 @@
     "topic": "Plugin",
     "description": "Block out levels in the editor",
     "url": "https://github.com/blackears/cyclopsLevelBuilder",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -445,7 +585,9 @@
     "topic": "Plugin",
     "description": "Behavior trees as an alternative to LimboAI",
     "url": "https://github.com/bitbrain/beehave",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -453,7 +595,9 @@
     "topic": "Plugin",
     "description": "Manage character states, UI flows and game modes",
     "url": "https://github.com/derkork/godot-statecharts",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -461,7 +605,9 @@
     "topic": "Plugin",
     "description": "Paint vegetation onto 3D surfaces",
     "url": "https://github.com/dreadpon/godot_spatial_gardener",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -469,7 +615,9 @@
     "topic": "Project",
     "description": "Official examples. Choose the branch for your engine version",
     "url": "https://github.com/godotengine/godot-demo-projects",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -477,7 +625,9 @@
     "topic": "Tool",
     "description": "Lint and format GDScript with Python",
     "url": "https://github.com/Scony/godot-gdscript-toolkit",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -485,7 +635,9 @@
     "topic": "Tool",
     "description": "Edit Godot projects in VS Code",
     "url": "https://github.com/godotengine/godot-vscode-plugin",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -493,7 +645,9 @@
     "topic": "Tool",
     "description": "Automate exports with Docker. Check your CI provider's usage limits",
     "url": "https://github.com/abarichello/godot-ci",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -501,7 +655,10 @@
     "topic": "Application",
     "description": "Create procedural materials and paint directly on 3D models",
     "url": "https://www.materialmaker.org/",
-    "license": ""
+    "license": "MIT",
+    "source": "https://github.com/RodZill4/material-maker",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -509,7 +666,9 @@
     "topic": "Application",
     "description": "Draw pixel art, tiles and animations. Download from Releases",
     "url": "https://github.com/Orama-Interactive/Pixelorama",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Godot",
@@ -517,7 +676,10 @@
     "topic": "Application",
     "description": "Edit, trim and prepare game audio",
     "url": "https://www.audacityteam.org/",
-    "license": ""
+    "license": "GPLv3 (distribution)",
+    "source": "https://github.com/audacity/audacity",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -525,7 +687,10 @@
     "topic": "Animation",
     "description": "Edit hand motion arcs in 3D. Track the blade tip with a helper object",
     "url": "https://extensions.blender.org/add-ons/editable-motion-paths/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.4.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -533,7 +698,10 @@
     "topic": "Skin weights",
     "description": "Find stray skin weights and clean up deformation around the knees",
     "url": "https://extensions.blender.org/add-ons/easyweight/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0 to < 6.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -541,7 +709,10 @@
     "topic": "Animation",
     "description": "Overlay adjacent poses to check windup, contact and recovery silhouettes",
     "url": "https://extensions.blender.org/add-ons/b-onion-skin/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -549,7 +720,10 @@
     "topic": "Animation",
     "description": "Compare animation curves frame by frame. Check foot sliding with movement in Godot",
     "url": "https://extensions.blender.org/add-ons/motion-inspector/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -557,7 +731,10 @@
     "topic": "Skin weights",
     "description": "Assign weights to a connected armor piece. Use gradual weights for flexible cloth",
     "url": "https://extensions.blender.org/add-ons/weight-bucket/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -565,7 +742,10 @@
     "topic": "Animation",
     "description": "Match the scene frame range to the active action",
     "url": "https://extensions.blender.org/add-ons/action-to-scene-range/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -573,7 +753,10 @@
     "topic": "Quality checks",
     "description": "Render each action separately to compare clips before and after edits",
     "url": "https://extensions.blender.org/add-ons/batch-render-actions/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -581,7 +764,10 @@
     "topic": "Animation",
     "description": "Adjust shield placement across multiple poses while preserving motion",
     "url": "https://extensions.blender.org/add-ons/anim-offset-pro/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.4.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -589,7 +775,10 @@
     "topic": "Animation",
     "description": "Retarget animation onto a duplicate rig. Check axes, rest pose and limb proportions",
     "url": "https://extensions.blender.org/add-ons/retarget/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -597,7 +786,10 @@
     "topic": "Animation",
     "description": "Try 55 procedural motions, including sidesteps and retreats",
     "url": "https://extensions.blender.org/add-ons/moveset/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -605,7 +797,10 @@
     "topic": "Godot",
     "description": "Test collision shapes on a sample export and check for duplicate colliders",
     "url": "https://extensions.blender.org/add-ons/omi-physics-body-gltf-extension/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -613,7 +808,10 @@
     "topic": "Godot",
     "description": "Export multi-object levels and check that the scene hierarchy survives",
     "url": "https://extensions.blender.org/add-ons/goblend/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.7",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -621,7 +819,10 @@
     "topic": "Rigging",
     "description": "Build a control rig. Retarget existing animations when changing skeletons",
     "url": "https://extensions.blender.org/add-ons/cloudrig/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0 to < 6.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -629,7 +830,10 @@
     "topic": "Rigging",
     "description": "Prototype foot planting and verify custom bone hierarchies manually",
     "url": "https://extensions.blender.org/add-ons/nk-auto-ik/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -637,7 +841,10 @@
     "topic": "Rigging",
     "description": "Set IK pole angles for knees and elbows",
     "url": "https://extensions.blender.org/add-ons/bone-math/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -645,7 +852,10 @@
     "topic": "Rigging",
     "description": "Create visible controls for weapons, shields and feet",
     "url": "https://extensions.blender.org/add-ons/bone-widget/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -653,7 +863,10 @@
     "topic": "Rigging",
     "description": "Select bones from a panel when armor obscures them",
     "url": "https://extensions.blender.org/add-ons/freepicker/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.3.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -661,7 +874,10 @@
     "topic": "Rigging",
     "description": "Switch a prop from hand to scabbard. Bake the change before export",
     "url": "https://extensions.blender.org/add-ons/parent-switch/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -669,7 +885,10 @@
     "topic": "Rigging",
     "description": "Pass a prop between hands and check alignment at contact",
     "url": "https://extensions.blender.org/add-ons/prop-handoff/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -677,7 +896,10 @@
     "topic": "Rigging",
     "description": "Match forward and inverse kinematics to prevent jumps when switching",
     "url": "https://extensions.blender.org/add-ons/fk-ik-snapping-tools/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -685,7 +907,10 @@
     "topic": "Skin weights",
     "description": "Transfer weights between interchangeable costume pieces",
     "url": "https://extensions.blender.org/add-ons/mio3-copy-weight/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -693,7 +918,10 @@
     "topic": "Skin weights",
     "description": "Correct shoulder deformation when raising a weapon",
     "url": "https://extensions.blender.org/add-ons/pose-shape-keys/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0 to < 6.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -701,7 +929,10 @@
     "topic": "Skin weights",
     "description": "Fix a problem pose without rebuilding the rig",
     "url": "https://extensions.blender.org/add-ons/corrective-shape-keys/",
-    "license": "GPL-2.0-or-later"
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -709,7 +940,10 @@
     "topic": "Animation",
     "description": "Smooth motion paths with brush strokes",
     "url": "https://extensions.blender.org/add-ons/motion-brush/",
-    "license": "GPL-3.0-or-later · CC0-1.0"
+    "license": "GPL-3.0-or-later · CC0-1.0",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -717,7 +951,10 @@
     "topic": "Animation",
     "description": "Try an alternative retargeting workflow for existing clips",
     "url": "https://extensions.blender.org/add-ons/bulletproof-retarget/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -725,7 +962,10 @@
     "topic": "Animation",
     "description": "Remove forward motion from a run cycle so the game controller sets the speed",
     "url": "https://extensions.blender.org/add-ons/inplace-anim-tool/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -733,7 +973,10 @@
     "topic": "Animation",
     "description": "Add a root bone to an imported rig",
     "url": "https://extensions.blender.org/add-ons/root-maker/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -741,7 +984,10 @@
     "topic": "Animation",
     "description": "Experiment with creature gait on a separate rig",
     "url": "https://extensions.blender.org/add-ons/gaitkeeper/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -749,7 +995,10 @@
     "topic": "Animation",
     "description": "Add secondary motion to plumes or tails and check the baked animation",
     "url": "https://extensions.blender.org/add-ons/exea-jiggle/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -757,7 +1006,10 @@
     "topic": "Animation",
     "description": "Simulate flexible parts. Use only one solver per bone chain",
     "url": "https://extensions.blender.org/add-ons/jiggle-physics/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -765,7 +1017,10 @@
     "topic": "Animation",
     "description": "Batch edit NLA strips for long animation sequences",
     "url": "https://extensions.blender.org/add-ons/nla-batch-editor/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -773,7 +1028,10 @@
     "topic": "Animation",
     "description": "Remove redundant channels on a copy and compare the starting pose",
     "url": "https://extensions.blender.org/add-ons/remove-static-fcurves/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -781,7 +1039,10 @@
     "topic": "Godot",
     "description": "Convert bendy bones to a chain of regular bones for export",
     "url": "https://extensions.blender.org/add-ons/bbone-to-bones/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -789,7 +1050,10 @@
     "topic": "Godot",
     "description": "Export patrol curves to Godot Path3D and implement movement in the engine",
     "url": "https://extensions.blender.org/add-ons/godot-path3d-export/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -797,7 +1061,10 @@
     "topic": "Godot",
     "description": "Prepare game props in batches and check their scale",
     "url": "https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -805,7 +1072,10 @@
     "topic": "Godot",
     "description": "Create custom detail levels and compare them with automatic LODs",
     "url": "https://extensions.blender.org/add-ons/lod-gen/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -813,7 +1083,10 @@
     "topic": "Godot",
     "description": "Bake vertex motion into textures for large effects. Check shader support in Godot",
     "url": "https://extensions.blender.org/add-ons/openvat/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -821,7 +1094,10 @@
     "topic": "Mesh",
     "description": "Build edge loops around elbows and knees over a generated mesh",
     "url": "https://extensions.blender.org/add-ons/polyquilt-fork/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -829,7 +1105,10 @@
     "topic": "Mesh",
     "description": "Compare manual retopology tools on the same test mesh",
     "url": "https://extensions.blender.org/add-ons/topopot-retopo-tool/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -837,7 +1116,10 @@
     "topic": "Mesh",
     "description": "Even out edge loops on shield rims, helmets and handles",
     "url": "https://extensions.blender.org/add-ons/looptools/",
-    "license": "GPL-2.0-or-later"
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -845,7 +1127,10 @@
     "topic": "Mesh",
     "description": "Fill small gaps during manual retopology",
     "url": "https://extensions.blender.org/add-ons/f2/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -853,7 +1138,10 @@
     "topic": "Mesh",
     "description": "Fit a new edge loop to the curvature of a surface",
     "url": "https://extensions.blender.org/add-ons/edgeflow/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -861,7 +1149,10 @@
     "topic": "Mesh",
     "description": "Cut openings and grooves into hard surfaces, then check normals",
     "url": "https://extensions.blender.org/add-ons/bool-tool/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -869,7 +1160,10 @@
     "topic": "UVs and materials",
     "description": "Edit UVs for armor and cloth",
     "url": "https://extensions.blender.org/add-ons/mio3-uv/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.0.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -877,7 +1171,10 @@
     "topic": "UVs and materials",
     "description": "Match texel density across cloth and metal on one atlas",
     "url": "https://extensions.blender.org/add-ons/texel-density-checker/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -885,7 +1182,10 @@
     "topic": "UVs and materials",
     "description": "Use a checker pattern to spot stretched UVs",
     "url": "https://extensions.blender.org/add-ons/zenuvchecker/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -893,7 +1193,10 @@
     "topic": "UVs and materials",
     "description": "Paint wear, patterns and masks in layers and bake maps for the game",
     "url": "https://extensions.blender.org/add-ons/ucupaint/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -901,7 +1204,10 @@
     "topic": "UVs and materials",
     "description": "Bake procedural materials into PBR maps for GLB export",
     "url": "https://extensions.blender.org/add-ons/mat-baker/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -909,7 +1215,10 @@
     "topic": "UVs and materials",
     "description": "Review settings before a long bake",
     "url": "https://extensions.blender.org/add-ons/bake-preflight/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.5.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -917,7 +1226,10 @@
     "topic": "UVs and materials",
     "description": "Combine materials on a copy and check roughness and metallic response",
     "url": "https://extensions.blender.org/add-ons/bake-to-single-material/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 5.1.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -925,7 +1237,10 @@
     "topic": "UVs and materials",
     "description": "Pack occlusion into red, roughness into green and metallic into blue",
     "url": "https://extensions.blender.org/add-ons/beyond-channel-packer/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0 to < 5.9.999",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -933,7 +1248,10 @@
     "topic": "UVs and materials",
     "description": "Review material assignments and find duplicates before joining meshes",
     "url": "https://extensions.blender.org/add-ons/material-utilities/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -941,7 +1259,10 @@
     "topic": "Environment",
     "description": "Block out terrain and create a simpler mesh for collisions",
     "url": "https://extensions.blender.org/add-ons/antlandscape/",
-    "license": "GPL-2.0-or-later"
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -949,7 +1270,10 @@
     "topic": "Environment",
     "description": "Scatter grass and rocks and compare with Godot MultiMesh",
     "url": "https://extensions.blender.org/add-ons/scatter-objects/",
-    "license": "GPL-2.0-or-later"
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -957,7 +1281,10 @@
     "topic": "Quality checks",
     "description": "Review motion before the final render",
     "url": "https://extensions.blender.org/add-ons/anim-reviewer/",
-    "license": "GPL-3.0-or-later"
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -965,7 +1292,10 @@
     "topic": "Quality checks",
     "description": "Inspect a character silhouette from every angle",
     "url": "https://extensions.blender.org/add-ons/turnaround-camera/",
-    "license": "GPL-2.0-or-later"
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "compatibility": "Blender ≥ 4.2.0",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -973,7 +1303,9 @@
     "topic": "Animation",
     "description": "Edit curves and offsets. Compare with Anim Offset Pro and verify the fork's license",
     "url": "https://github.com/maneerat3d/animaide",
-    "license": ""
+    "license": "GPL-3.0-or-later",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -981,7 +1313,9 @@
     "topic": "Godot",
     "description": "Create primitive and convex colliders and check naming conventions",
     "url": "https://github.com/Weisl/simple_collider",
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -989,7 +1323,9 @@
     "topic": "Mesh",
     "description": "Retopologize generated meshes and check external solver requirements",
     "url": "https://github.com/mlstr0m/requad",
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -997,7 +1333,9 @@
     "topic": "Godot",
     "description": "Design Godot levels in Blender and verify component compatibility",
     "url": "https://github.com/gd-3d/bless",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1005,7 +1343,9 @@
     "topic": "Animation",
     "description": "Add springs and wind to bone chains. Check licensing and baking support",
     "url": "https://github.com/kimss2x/SpringMagic",
-    "license": ""
+    "license": "GPL-2.0-or-later",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1013,7 +1353,9 @@
     "topic": "Animation",
     "description": "Layer adjustments over NLA tracks and check Blender API compatibility",
     "url": "https://github.com/evilmushroom/Animation-Layers-for-Blender",
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1021,7 +1363,10 @@
     "topic": "Mesh",
     "description": "Generate hair guides from geometry and plan game-ready hair separately",
     "url": "https://github.com/Jandals/HairNet",
-    "license": ""
+    "license": "GPL-2.0-or-later",
+    "source": "https://github.com/Jandals/HairNet/blob/afa74361b9ed58af8bb161ea154b187e9280d824/hairNet/__init__.py",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1029,7 +1374,9 @@
     "topic": "UVs and materials",
     "description": "Browse the asset library. Some content is paid and each asset has its own terms",
     "url": "https://github.com/BlenderKit/Blendkit",
-    "license": "GPL-2.0"
+    "license": "GPL-2.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1037,7 +1384,9 @@
     "topic": "Animation",
     "description": "Original legacy project. Check compatibility and compare maintained forks",
     "url": "https://github.com/shteeve3d/blender-wiggle-2",
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1045,7 +1394,10 @@
     "topic": "UVs and materials",
     "description": "UV editing toolkit. Check compatibility with current Blender versions",
     "url": "https://github.com/franMarz/TexTools-Blender",
-    "license": ""
+    "license": "GPL-3.0-or-later",
+    "source": "https://github.com/franMarz/TexTools-Blender/blob/89cb4cfe486de1643263b2e4d69d47c4ba3d886b/LICENSE.txt",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1053,7 +1405,9 @@
     "topic": "Animation",
     "description": "Retarget motion capture. Check service access and licensing",
     "url": "https://github.com/Rokoko/rokoko-studio-live-blender",
-    "license": "LGPL-3.0"
+    "license": "LGPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1061,7 +1415,10 @@
     "topic": "Godot",
     "description": "Transfer complex scenes, collisions, materials and MultiMesh data. Check pricing",
     "url": "https://store.godotengine.org/asset/michael-jared/blender-godot-pipeline/",
-    "license": "Check with author"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.1",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
@@ -1069,39 +1426,53 @@
     "topic": "Rigging · Paid",
     "description": "Paid rigging, animation retargeting and export tools for character production",
     "url": "https://superhivemarket.com/products/auto-rig-pro",
-    "license": "Check with author"
+    "license": "Commercial (Superhive)",
+    "usage": "Paid",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
     "name": "Rigify",
     "topic": "Rigging",
-    "description": "Build a control rig on a copy of your character",
+    "description": "Build a control rig on a copy of your character · Bundled with Blender",
     "url": "https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/introduction.html",
-    "license": "Bundled with Blender"
+    "license": "Blender manual (documentation)",
+    "usage": "Documentation",
+    "compatibility": "Blender 4.5 docs",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
     "name": "Pose Library",
     "topic": "Animation",
-    "description": "Store and reuse key poses for attacks and blocks",
+    "description": "Store and reuse key poses for attacks and blocks · Bundled with Blender",
     "url": "https://docs.blender.org/manual/en/latest/animation/armatures/posing/editing/pose_library.html",
-    "license": "Bundled with Blender"
+    "license": "Blender manual (documentation)",
+    "usage": "Documentation",
+    "compatibility": "Blender latest docs",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
     "name": "Node Wrangler",
     "topic": "UVs and materials",
-    "description": "Connect PBR texture maps more quickly",
+    "description": "Connect PBR texture maps more quickly · Bundled with Blender",
     "url": "https://docs.blender.org/manual/en/4.5/addons/node/node_wrangler.html",
-    "license": "Bundled with Blender"
+    "license": "Blender manual (documentation)",
+    "usage": "Documentation",
+    "compatibility": "Blender 4.5 docs",
+    "status": "Unverified"
   },
   {
     "category": "Blender",
     "name": "glTF 2.0",
     "topic": "Godot",
-    "description": "Export game models as GLB and check animation clips on reimport",
+    "description": "Export game models as GLB and check animation clips on reimport · Bundled with Blender",
     "url": "https://docs.blender.org/manual/en/4.5/addons/import_export/scene_gltf2.html",
-    "license": "Bundled with Blender"
+    "license": "Blender manual (documentation)",
+    "usage": "Documentation",
+    "compatibility": "Blender 4.5 docs",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1109,7 +1480,13 @@
     "topic": "Godot",
     "description": "Write and review GDScript",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-gdscript",
+    "related": "godot-csharp",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1117,7 +1494,12 @@
     "topic": "Godot",
     "description": "Organize scene trees, nodes and instancing",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-nodes-scenes",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-nodes-scenes",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1125,7 +1507,12 @@
     "topic": "Godot",
     "description": "Connect signals and groups for damage, events and UI",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-signals-groups",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-signals-groups",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1133,7 +1520,12 @@
     "topic": "Godot",
     "description": "Set up 3D coordinates, cameras, lighting and environments",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-3d-essentials",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-3d-essentials",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1141,7 +1533,13 @@
     "topic": "Godot",
     "description": "Configure collision layers, masks, raycasts and hit detection",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-physics",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-physics",
+    "related": "godot-2d-movement, godot-tilemap",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1149,7 +1547,13 @@
     "topic": "Godot",
     "description": "Manage animation playback and transitions with AnimationTree",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-animation",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-animation",
+    "related": "godot-2d-movement, godot-ui-control",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1157,7 +1561,13 @@
     "topic": "Godot",
     "description": "Write shaders for materials and visual effects",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-shaders",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-shaders",
+    "related": "godot-ui-control",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1165,7 +1575,13 @@
     "topic": "Godot",
     "description": "Run automated tests without a window and verify exit codes",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript-headless-testing",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-gdscript-headless-testing",
+    "related": "godot-2d-movement, godot-export",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1173,7 +1589,13 @@
     "topic": "Godot",
     "description": "Calculate damage and manage invulnerability windows",
     "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-combat-system",
-    "license": "LGPL-3.0"
+    "license": "LGPL-3.0",
+    "skill": "godot-combat-system",
+    "source": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/db004d74c40686ca2f7a35fe067b119a9cda593e/LICENSE",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "setup": "Install with Nexus for Godot 4.8 fixes. Upstream examples have compile errors.",
+    "status": "Experimental"
   },
   {
     "category": "Skills",
@@ -1181,7 +1603,13 @@
     "topic": "Godot",
     "description": "Implement inventory slots, stacks and drag-and-drop",
     "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-inventory-system",
-    "license": "LGPL-3.0"
+    "license": "LGPL-3.0",
+    "skill": "godot-inventory-system",
+    "source": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/db004d74c40686ca2f7a35fe067b119a9cda593e/LICENSE",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "setup": "Install with Nexus for Godot 4.8 weight, signal and stacking fixes.",
+    "status": "Experimental"
   },
   {
     "category": "Skills",
@@ -1189,7 +1617,13 @@
     "topic": "Godot",
     "description": "Check scripts, scenes and engine logs",
     "url": "https://github.com/ziva-sh/godot-skills/tree/f3199da6413bc40bfb8733bd0189761c237c64cf/skills/godot-verify",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-verify",
+    "source": "https://github.com/ziva-sh/godot-skills/blob/f3199da6413bc40bfb8733bd0189761c237c64cf/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot ≥ 4.3",
+    "setup": "Godot 4.3 or later (snippets tested on 4.7.2)",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1197,7 +1631,13 @@
     "topic": "EL4CTEO",
     "description": "Run Blender through the command line or MCP and check the environment",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-core",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-core",
+    "related": "blender-addon-development, blender-camera-framing, blender-compositing, blender-gaussian-splats, blender-hair-grooming, blender-hardsurface-modeling, blender-lighting-lookdev, blender-rendering, blender-scene-setup, blender-sculpting, blender-simulation, blender-video-editing, blender-weather-fx",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1205,7 +1645,14 @@
     "topic": "EL4CTEO",
     "description": "Edit keyframes, motion curves and animation loops",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-animation",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-animation",
+    "requires": "blender-core",
+    "related": "blender-camera-framing",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1213,7 +1660,13 @@
     "topic": "EL4CTEO",
     "description": "Build character skeletons and controls and check skin deformation",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-character-rigging",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-character-rigging",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1221,7 +1674,14 @@
     "topic": "EL4CTEO",
     "description": "Fit clothing to a moving character",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-clothing",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-clothing",
+    "requires": "blender-core",
+    "related": "blender-simulation",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1229,7 +1689,13 @@
     "topic": "EL4CTEO",
     "description": "Inspect assets for geometry and export problems",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-asset-qa",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-asset-qa",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1237,7 +1703,13 @@
     "topic": "EL4CTEO",
     "description": "Compare a GLB export with its source, including scale and animation clips",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-export-pipelines",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-export-pipelines",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1245,7 +1717,12 @@
     "topic": "gamedev-skills",
     "description": "Tune recoil, hit pauses and camera feedback",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-feel",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "game-feel",
+    "related": "input-systems, physics-tuning, shader-programming",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1253,7 +1730,12 @@
     "topic": "gamedev-skills",
     "description": "Build and tune gameplay cameras",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/camera-systems",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "camera-systems",
+    "related": "input-systems, physics-tuning",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1261,7 +1743,12 @@
     "topic": "gamedev-skills",
     "description": "Design NPC decisions with behavior trees and utility scores",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "ai-behavior-trees-utility-ai",
+    "related": "game-ai",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1269,7 +1756,15 @@
     "topic": "EL4CTEO",
     "description": "Match Godot APIs to the installed engine and run headless checks · Pair with EL4CTEO’s godot-gdscript or godot-csharp",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-core",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-core",
+    "requires": "godot-gdscript-el4cteo, godot-csharp",
+    "related": "godot-2d, godot-3d, godot-addons, godot-animation, godot-architecture, godot-game-feel, godot-migration, godot-modding-dlc, godot-narrative, godot-networking, godot-physics",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (standard or .NET build). Python 3.9+ for scripts. .NET 10+ SDK for C# projects.",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1277,7 +1772,14 @@
     "topic": "EL4CTEO",
     "description": "Check GDScript with gd_check.py alongside godot-core and godot-testing-debug",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-gdscript",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-gdscript-el4cteo",
+    "related": "godot-architecture",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+. Python 3.9+ for scripts/gd_check.py.",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1285,7 +1787,13 @@
     "topic": "EL4CTEO",
     "description": "Build and check Godot .NET projects alongside godot-core and godot-testing-debug",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-csharp",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-csharp",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ .NET build, .NET SDK 10+. Python 3.9+ for scripts.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1293,7 +1801,15 @@
     "topic": "EL4CTEO",
     "description": "Set up navigation meshes, agents and pathfinding",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-navigation-ai",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-navigation-ai",
+    "requires": "godot-core",
+    "related": "godot-addons, godot-architecture",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1301,7 +1817,14 @@
     "topic": "EL4CTEO",
     "description": "Debug scenes and structure repeatable tests · Pair with EL4CTEO’s godot-gdscript or godot-csharp",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-testing-debug",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-testing-debug",
+    "requires": "godot-core",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+. GdUnit4 6.2.x, gdUnit4Net (gdUnit4.api 5.1, test.adapter 3.1). Python 3.9+.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1309,7 +1832,15 @@
     "topic": "roble3",
     "description": "Review movement, timing, foot contact and loop seams · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "animation-quality-gate",
+    "requires": "text-to-blender",
+    "related": "quality-refinement-autoloop",
+    "source": "https://github.com/roble3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender MCP",
+    "setup": "Pillow for contact sheets, Blender MCP for scene operations.",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1317,7 +1848,15 @@
     "topic": "roble3",
     "description": "Plan a 3D model from reference art and check its silhouette · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "reference-to-3d",
+    "requires": "text-to-blender",
+    "related": "atlas-uv-fitting, blender-uv-texturing, contour-to-mesh, mascot-logo-reconstruction, orthographic-registration, reference-analysis-validator",
+    "source": "https://github.com/roble3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender MCP",
+    "setup": "Blender MCP, OpenCV, NumPy, optional scikit-image.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1325,7 +1864,14 @@
     "topic": "roble3",
     "description": "Compare multiple views and refine the mesh against references · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/multiview-fit-loop",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "multiview-fit-loop",
+    "requires": "text-to-blender",
+    "source": "https://github.com/roble3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender MCP",
+    "setup": "Blender MCP, OpenCV and NumPy.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1333,7 +1879,14 @@
     "topic": "roble3",
     "description": "Drive Blender through MCP and provide shared helpers for roble3 skills",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/text-to-blender",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "text-to-blender",
+    "related": "blender-animation, blender-cameras, blender-export, blender-lighting, blender-materials, blender-modeling, blender-pro-workflow, blender-rendering, blender-skill-harmonizer, quality-refinement-autoloop, wireframe-to-3d",
+    "source": "https://github.com/roble3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender MCP",
+    "setup": "Configured Blender MCP. Nexus supplies two missing reference notes.",
+    "status": "Experimental"
   },
   {
     "category": "Skills",
@@ -1341,7 +1894,13 @@
     "topic": "EL4CTEO",
     "description": "Reduce geometry and material costs for real-time rendering",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-game-optimization",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-game-optimization",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1349,7 +1908,13 @@
     "topic": "EL4CTEO",
     "description": "Rebuild topology and lay out UVs",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-retopology-uv",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-retopology-uv",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1357,7 +1922,13 @@
     "topic": "EL4CTEO",
     "description": "Set up physically based materials in Blender",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-pbr-materials",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-pbr-materials",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1365,7 +1936,13 @@
     "topic": "EL4CTEO",
     "description": "Bake surface detail and texture maps",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-texture-baking",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-texture-baking",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1373,7 +1950,13 @@
     "topic": "EL4CTEO",
     "description": "Build stylized materials and non-photorealistic shading",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-stylized-npr",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-stylized-npr",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1381,7 +1964,13 @@
     "topic": "EL4CTEO",
     "description": "Create and test facial expressions with shape keys",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-facial-shapekeys",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-facial-shapekeys",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1389,7 +1978,13 @@
     "topic": "EL4CTEO",
     "description": "Build reusable environment pieces",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-environment-kits",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-environment-kits",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1397,7 +1992,13 @@
     "topic": "EL4CTEO",
     "description": "Automate repetitive Blender operations",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-pipeline-automation",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-pipeline-automation",
+    "requires": "blender-core",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1405,7 +2006,14 @@
     "topic": "EL4CTEO",
     "description": "Build procedural geometry with node graphs",
     "url": "https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-geometry-nodes",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "blender-geometry-nodes",
+    "requires": "blender-core",
+    "related": "blender-compositing, blender-gaussian-splats",
+    "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Blender 5.2 / 5.3",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1413,7 +2021,15 @@
     "topic": "EL4CTEO",
     "description": "Profile frame time and identify bottlenecks",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-performance",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-performance",
+    "requires": "godot-core",
+    "related": "godot-3d, godot-physics",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1421,7 +2037,14 @@
     "topic": "EL4CTEO",
     "description": "Organize sound playback, buses and mixing",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-audio",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-audio",
+    "requires": "godot-core",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1429,7 +2052,14 @@
     "topic": "EL4CTEO",
     "description": "Map actions across keyboards, mice and controllers",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-input",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-input",
+    "requires": "godot-core",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1437,7 +2067,15 @@
     "topic": "EL4CTEO",
     "description": "Configure export presets for target platforms",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-export-platforms",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-export-platforms",
+    "requires": "godot-core",
+    "related": "godot-3d",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (Web: GDScript only). Python 3.9+ for scripts/export.py and scripts/serve_web.py.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1445,7 +2083,15 @@
     "topic": "EL4CTEO",
     "description": "Generate game content procedurally",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-procedural",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-procedural",
+    "requires": "godot-core",
+    "related": "godot-3d, godot-addons",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1453,7 +2099,15 @@
     "topic": "EL4CTEO",
     "description": "Build responsive game menus and HUDs",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-ui",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-ui",
+    "requires": "godot-core",
+    "related": "godot-2d",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+ (GDScript and C#).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1461,7 +2115,14 @@
     "topic": "EL4CTEO",
     "description": "Implement shaders and visual effects in Godot",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-shaders-vfx",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "godot-shaders-vfx",
+    "requires": "godot-core",
+    "source": "https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "setup": "Godot 4.8+. Python 3.9+ for scripts/shader_check.py.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1469,7 +2130,13 @@
     "topic": "gamedev-skills",
     "description": "Organize reusable data with Godot resources",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-resources",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "godot-resources",
+    "related": "godot-csharp",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.x",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1477,7 +2144,12 @@
     "topic": "gamedev-skills",
     "description": "Plan routes, encounters and level pacing",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/level-design",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "level-design",
+    "related": "game-ai, procedural-gen",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1485,7 +2157,12 @@
     "topic": "gamedev-skills",
     "description": "Coordinate art direction across characters and environments",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-visuals",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "game-visuals",
+    "related": "performance-optimization",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1493,7 +2170,12 @@
     "topic": "gamedev-skills",
     "description": "Design character progression, attributes and combat systems",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/genres/rpg",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "rpg",
+    "related": "roguelike, survival-crafting",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1501,7 +2183,12 @@
     "topic": "gamedev-skills",
     "description": "Design persistent saves and plan migrations",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/save-systems",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "save-systems",
+    "related": "input-systems, procedural-gen",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1509,7 +2196,11 @@
     "topic": "gamedev-skills",
     "description": "Define the core cycle of player actions and rewards",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/game-loop",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "game-loop",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1517,7 +2208,11 @@
     "topic": "gamedev-skills",
     "description": "Choose audio cues and balance their levels",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/audio-design",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "audio-design",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1525,7 +2220,12 @@
     "topic": "gamedev-skills",
     "description": "Review controls, feedback and interface readability",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-ui-ux",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "game-ui-ux",
+    "related": "create-game-assets, dialogue-systems, input-systems",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1533,7 +2233,12 @@
     "topic": "abagames",
     "description": "Synthesize game sounds in Godot",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/creating-godot-procedural-audio",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "creating-godot-procedural-audio",
+    "related": "directing-game-visuals, scaffolding-godot-mini-games",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1541,7 +2246,12 @@
     "topic": "abagames",
     "description": "Measure and tune gameplay balance",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/evaluating-gameplay-balance",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "evaluating-gameplay-balance",
+    "related": "running-headless-godot, scaffolding-godot-mini-games",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1549,7 +2259,12 @@
     "topic": "abagames",
     "description": "Review screen readability during gameplay",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/auditing-game-screen-readability",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "auditing-game-screen-readability",
+    "related": "directing-game-visuals, gating-intent-legibility",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1557,7 +2272,12 @@
     "topic": "abagames",
     "description": "Test rules such as limiting a hit to one damage event per target",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/implementing-gameplay-invariants",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "implementing-gameplay-invariants",
+    "related": "designing-mini-games",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1565,7 +2285,13 @@
     "topic": "gamedev-skills",
     "description": "Prepare an itch.io release",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/itch-publish",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "itch-publish",
+    "related": "game-jam, prototype-fast",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "setup": "itch.io account and butler for uploads.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1573,7 +2299,13 @@
     "topic": "gamedev-skills",
     "description": "Prepare a Steam release",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows/steam-publish",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "steam-publish",
+    "related": "game-jam, prototype-fast",
+    "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+    "usage": "Commercial · permissive",
+    "setup": "Steamworks account and SteamCMD for uploads.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1581,7 +2313,11 @@
     "topic": "Community",
     "description": "Plan art direction, environments and tilesets",
     "url": "https://github.com/fenre/skills/tree/e8371e9493c3acf6ac4b35e5f65f4c4ac4d68fcc/game-graphics",
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "skill": "game-graphics",
+    "source": "https://github.com/fenre/skills/blob/e8371e9493c3acf6ac4b35e5f65f4c4ac4d68fcc/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1589,7 +2325,11 @@
     "topic": "Community",
     "description": "Design audio around the hardware limits of a chosen era",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/building-era-authentic-game-audio",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "building-era-authentic-game-audio",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1597,7 +2337,11 @@
     "topic": "Community",
     "description": "Build a consistent set of arcade sound effects",
     "url": "https://github.com/abagames/agentic-gamedev-skills/tree/85d072d6237d8b4531fcdb31ca6fe3d413d11200/.agents/skills/designing-retro-arcade-sound-kits",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "designing-retro-arcade-sound-kits",
+    "source": "https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/LICENSE",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1605,7 +2349,12 @@
     "topic": "Community",
     "description": "Synthesize and analyze audio locally",
     "url": "https://github.com/ruminoob/sound-skill/tree/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/sound",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "sound",
+    "source": "https://github.com/ruminoob/sound-skill/blob/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/LICENSE",
+    "usage": "Commercial · permissive",
+    "setup": "Python + scripts/requirements.txt (NumPy, SciPy, soundfile, matplotlib, pyloudnorm, pedalboard).",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1613,7 +2362,12 @@
     "topic": "Community",
     "description": "Compose MIDI and render music",
     "url": "https://github.com/sirruf/music-gen-skill/tree/a025267abd8b669035695f60ff22b54fc71c1362",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "music-gen",
+    "source": "https://github.com/sirruf/music-gen-skill/blob/a025267abd8b669035695f60ff22b54fc71c1362/LICENSE",
+    "usage": "Commercial · permissive",
+    "setup": "MIDI path needs mido, Bash, a SoundFont and FluidSynth or TiMidity.",
+    "status": "Unverified"
   },
   {
     "category": "Skills",
@@ -1621,7 +2375,11 @@
     "topic": "Included",
     "description": "Prepare local SDXL concept art requests for ComfyUI",
     "url": "skills/nexus-concept",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-concept",
+    "usage": "Commercial · permissive",
+    "setup": "ComfyUI + SDXL. Tile mode also needs spinagon SeamlessTile and CircularVAEDecode.",
+    "status": "Experimental"
   },
   {
     "category": "Skills",
@@ -1629,7 +2387,10 @@
     "topic": "Included",
     "description": "Synthesize a looping WAV at a chosen tempo",
     "url": "skills/nexus-music",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-music",
+    "usage": "Commercial · permissive",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1637,7 +2398,10 @@
     "topic": "Included",
     "description": "Create sword swings, impacts and pickup sounds offline",
     "url": "skills/nexus-sfx",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-sfx",
+    "usage": "Commercial · permissive",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1645,7 +2409,10 @@
     "topic": "Included",
     "description": "Generate seamless wood textures and review material maps",
     "url": "skills/nexus-texture",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-texture",
+    "usage": "Commercial · permissive",
+    "status": "Tested"
   },
   {
     "category": "Skills",
@@ -1653,7 +2420,11 @@
     "topic": "Included",
     "description": "Generate geometry from a PNG with local ComfyUI and Hunyuan3D 2.0",
     "url": "skills/nexus-hunyuan3d-local",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-hunyuan3d-local",
+    "usage": "Commercial · permissive",
+    "setup": "ComfyUI + Hunyuan3D v2 checkpoint and your own input PNG.",
+    "status": "Experimental"
   },
   {
     "category": "Skills",
@@ -1661,7 +2432,11 @@
     "topic": "Included",
     "description": "Review a Blender model before exporting it to Godot",
     "url": "skills/nexus-blender-review",
-    "license": "MIT"
+    "license": "MIT",
+    "skill": "nexus-blender-review",
+    "usage": "Commercial · permissive",
+    "setup": "Python 3.10+, Blender and Godot. GLB inventory tested.",
+    "status": "Tested"
   },
   {
     "category": "Tools",
@@ -1669,7 +2444,9 @@
     "topic": "Pipeline",
     "description": "Check glTF and GLB files for format errors",
     "url": "https://github.com/KhronosGroup/glTF-Validator",
-    "license": ""
+    "license": "Apache-2.0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1677,7 +2454,10 @@
     "topic": "Pipeline",
     "description": "Inspect and optimize geometry and textures from the command line",
     "url": "https://gltf-transform.dev/cli",
-    "license": ""
+    "license": "MIT",
+    "source": "https://github.com/donmccurdy/glTF-Transform",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1685,7 +2465,10 @@
     "topic": "Pipeline",
     "description": "Build a game for a target platform",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/export/exporting_projects.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1693,7 +2476,11 @@
     "topic": "Pipeline",
     "description": "Get matching editor and export template versions",
     "url": "https://godotengine.org/download/archive/4.8-stable/",
-    "license": ""
+    "license": "MIT (engine)",
+    "source": "https://godotengine.org/license/",
+    "usage": "Commercial · permissive",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1701,7 +2488,10 @@
     "topic": "Pipeline",
     "description": "Find expensive calls within a frame",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/scripting/debug/the_profiler.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1709,7 +2499,10 @@
     "topic": "Pipeline",
     "description": "Inspect rendering and GPU draw calls",
     "url": "https://renderdoc.org/",
-    "license": ""
+    "license": "MIT",
+    "source": "https://github.com/baldurk/renderdoc",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1717,7 +2510,10 @@
     "topic": "Pipeline",
     "description": "Generate levels of detail for imported meshes",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/3d/mesh_lod.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1725,7 +2521,10 @@
     "topic": "Pipeline",
     "description": "Capture motion using cameras",
     "url": "https://docs.freemocap.org/about/about-us/",
-    "license": ""
+    "license": "AGPL-3.0",
+    "source": "https://github.com/freemocap/freemocap",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1733,7 +2532,10 @@
     "topic": "Pipeline",
     "description": "Set up inverse kinematics for limbs",
     "url": "https://docs.godotengine.org/en/4.8/classes/class_twoboneik3d.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1741,7 +2543,10 @@
     "topic": "Pipeline",
     "description": "Add secondary motion to bone chains",
     "url": "https://docs.godotengine.org/en/4.8/classes/class_springbonesimulator3d.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1749,7 +2554,10 @@
     "topic": "Pipeline",
     "description": "Aim a bone at a target",
     "url": "https://docs.godotengine.org/en/4.8/classes/class_lookatmodifier3d.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1757,7 +2565,10 @@
     "topic": "Pipeline",
     "description": "Record frames from the engine",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/animation/creating_movies.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1765,7 +2576,10 @@
     "topic": "Pipeline",
     "description": "Sketch and refine concept art",
     "url": "https://krita.org/",
-    "license": ""
+    "license": "GPL-3.0",
+    "source": "https://github.com/KDE/krita",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1773,7 +2587,9 @@
     "topic": "Pipeline",
     "description": "Generate and paint over images in Krita",
     "url": "https://github.com/Acly/krita-ai-diffusion",
-    "license": ""
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1781,7 +2597,10 @@
     "topic": "Pipeline",
     "description": "Control asset imports with node naming conventions",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1789,7 +2608,10 @@
     "topic": "Pipeline",
     "description": "Automate scene processing after import",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1797,7 +2619,10 @@
     "topic": "Pipeline",
     "description": "Test UI layouts with longer translated strings",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/i18n/pseudolocalization.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1805,7 +2630,10 @@
     "topic": "Pipeline",
     "description": "Track game projects and large binary files",
     "url": "https://docs.godotengine.org/en/4.8/tutorials/best_practices/version_control_systems.html",
-    "license": ""
+    "license": "CC BY 3.0 (docs)",
+    "usage": "Commercial · obligations",
+    "compatibility": "Godot 4.8",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1813,7 +2641,10 @@
     "topic": "Pipeline",
     "description": "Back up working files",
     "url": "https://restic.net/",
-    "license": ""
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/restic/restic",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1821,7 +2652,10 @@
     "topic": "Creative",
     "description": "Install Python for Windows",
     "url": "https://www.python.org/downloads/windows/",
-    "license": ""
+    "license": "PSF License + notices",
+    "source": "https://github.com/python/cpython",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1829,7 +2663,10 @@
     "topic": "Creative",
     "description": "Download the painting application",
     "url": "https://krita.org/en/download/",
-    "license": ""
+    "license": "GPL-3.0",
+    "source": "https://github.com/KDE/krita",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1837,7 +2674,9 @@
     "topic": "Creative",
     "description": "Run local generation workflows",
     "url": "https://github.com/Comfy-Org/ComfyUI",
-    "license": ""
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1845,7 +2684,9 @@
     "topic": "Creative",
     "description": "Base model for concepts and materials",
     "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
-    "license": ""
+    "license": "OpenRAIL++",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1853,7 +2694,9 @@
     "topic": "Creative",
     "description": "Alternative image generation model",
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
-    "license": ""
+    "license": "Apache-2.0",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1861,7 +2704,9 @@
     "topic": "Creative",
     "description": "Procedural material editor and source code",
     "url": "https://github.com/RodZill4/material-maker",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1869,7 +2714,9 @@
     "topic": "Creative",
     "description": "Generate audio from text prompts",
     "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
-    "license": ""
+    "license": "Stability AI Community License",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1877,7 +2724,9 @@
     "topic": "Creative",
     "description": "Run local audio synthesis",
     "url": "https://github.com/Stability-AI/stable-audio-tools",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1885,7 +2734,9 @@
     "topic": "Creative",
     "description": "Review the terms for Stable Audio Open weights",
     "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md",
-    "license": ""
+    "license": "Stability AI Community License",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1893,7 +2744,9 @@
     "topic": "Creative",
     "description": "Arrange and mix music",
     "url": "https://github.com/LMMS/lmms",
-    "license": ""
+    "license": "GPL-2.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1901,7 +2754,9 @@
     "topic": "Creative",
     "description": "Render MIDI using a SoundFont",
     "url": "https://github.com/FluidSynth/fluidsynth",
-    "license": ""
+    "license": "LGPL-2.1",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1909,7 +2764,9 @@
     "topic": "Creative",
     "description": "Generate music locally",
     "url": "https://github.com/ACE-Music/ACE-Step-1.5",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1917,47 +2774,71 @@
     "topic": "Creative",
     "description": "Download ACE-Step model weights",
     "url": "https://huggingface.co/ACE-Music/Ace-Step1.5",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "ACE-Step skill",
     "topic": "Creative",
     "description": "Control music generation",
-    "url": "https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep",
-    "license": ""
+    "url": "https://github.com/ACE-Music/ace-step-skills/tree/4cdd152ec9c2004f641edf218c5561b160f28acc/skills/acestep",
+    "license": "Unconfirmed",
+    "skill": "acestep",
+    "requires": "acestep-songwriting",
+    "related": "acestep-lyrics-transcription, acestep-simplemv",
+    "usage": "Unconfirmed",
+    "setup": "ACE-Step API. For music video support use --related. No verified license for these instructions. Review the source before copying.",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "ACE-Step songwriting",
     "topic": "Creative",
     "description": "Plan song structure",
-    "url": "https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep-songwriting",
-    "license": ""
+    "url": "https://github.com/ACE-Music/ace-step-skills/tree/4cdd152ec9c2004f641edf218c5561b160f28acc/skills/acestep-songwriting",
+    "license": "Unconfirmed",
+    "skill": "acestep-songwriting",
+    "usage": "Unconfirmed",
+    "status": "Unverified",
+    "setup": "No verified license for these instructions. Review the source before copying."
   },
   {
     "category": "Tools",
     "name": "Forge Texture",
     "topic": "Creative",
     "description": "Prepare game textures",
-    "url": "https://github.com/luminary19/atelier/tree/main/skills/forge-texture",
-    "license": ""
+    "url": "https://github.com/luminary19/atelier/tree/c16c3429a5e161906b812db2972b7e7289021e7e/skills/forge-texture",
+    "license": "Unconfirmed",
+    "skill": "forge-texture",
+    "usage": "Unconfirmed",
+    "setup": "Check upstream Forge dependencies and license before use. No verified license for these instructions. Review the source before copying.",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "Material Maker guide",
     "topic": "Creative",
     "description": "Build procedural PBR graphs with the Material Maker reference in the Game Asset Engineering Toolkit",
-    "url": "https://github.com/mulosbron/game-dev-skills/blob/b42e7281b92144859076ed200cf63bf7f23e0dd9/references/material-maker.md",
-    "license": ""
+    "url": "https://github.com/mulosbron/game-asset-engineering-toolkit/blob/b42e7281b92144859076ed200cf63bf7f23e0dd9/references/material-maker.md",
+    "license": "Unconfirmed",
+    "usage": "Unconfirmed",
+    "status": "Unverified",
+    "setup": "No verified license for these instructions. Review the source before copying."
   },
   {
     "category": "Tools",
     "name": "ComfyUI Workflow Runner",
     "topic": "Creative",
     "description": "Work with a local ComfyUI instance",
-    "url": "https://github.com/budihartono/skill-comfyui-workflow-runner",
-    "license": ""
+    "url": "https://github.com/budihartono/skill-comfyui-workflow-runner/tree/9a905b4f271c737ddb46bd4d0aece599612a7b4d",
+    "license": "GPL-3.0-or-later",
+    "skill": "comfyui-workflow-runner",
+    "source": "https://github.com/budihartono/skill-comfyui-workflow-runner/blob/9a905b4f271c737ddb46bd4d0aece599612a7b4d/LICENSE",
+    "usage": "Commercial · obligations",
+    "setup": "Requires a configured ComfyUI server. Nexus normalizes the skill ID.",
+    "status": "Experimental"
   },
   {
     "category": "Tools",
@@ -1965,7 +2846,10 @@
     "topic": "3D",
     "description": "Install Git for Windows",
     "url": "https://git-scm.com/download/win",
-    "license": ""
+    "license": "GPL-2.0 (Git)",
+    "source": "https://github.com/git/git",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1973,7 +2857,9 @@
     "topic": "3D",
     "description": "Download weights for image-to-3D generation",
     "url": "https://huggingface.co/tencent/Hunyuan3D-2",
-    "license": ""
+    "license": "Tencent Hunyuan 3D 2.0 Community",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1981,7 +2867,9 @@
     "topic": "3D",
     "description": "Reconstruct a mesh from one image",
     "url": "https://github.com/VAST-AI-Research/TripoSR",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -1989,39 +2877,53 @@
     "topic": "3D",
     "description": "Download the TripoSR model",
     "url": "https://huggingface.co/stabilityai/TripoSR",
-    "license": ""
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "ComfyUI-Hunyuan3DWrapper",
     "topic": "3D",
     "description": "Run Hunyuan3D through custom ComfyUI nodes",
-    "url": "https://github.com/kijai/ComfyUI-Hunyuan3DWrapper/tree/main",
-    "license": ""
+    "url": "https://github.com/kijai/ComfyUI-Hunyuan3DWrapper/tree/2609efa38f6a98292476f714839b7c1e5f9b699a",
+    "license": "Tencent Hunyuan 3D 2.0 Community",
+    "source": "https://github.com/kijai/ComfyUI-Hunyuan3DWrapper/blob/2609efa38f6a98292476f714839b7c1e5f9b699a/LICENSE.txt",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "Hunyuan3D-2-1-Wrapper",
     "topic": "3D",
     "description": "Connect Hunyuan3D 2.1 to a local workflow",
-    "url": "https://github.com/ihmily/Hunyuan3D-2-1-Wrapper/tree/main",
-    "license": ""
+    "url": "https://github.com/ihmily/Hunyuan3D-2-1-Wrapper/tree/63e286eb84a51115f92ffa4a503b9586945aad01",
+    "license": "Tencent Hunyuan 3D 2.1 Community",
+    "source": "https://github.com/ihmily/Hunyuan3D-2-1-Wrapper/blob/63e286eb84a51115f92ffa4a503b9586945aad01/LICENSE",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "Hunyuan3D-2.1",
     "topic": "3D",
     "description": "Explore the Hunyuan3D 2.1 source and setup instructions",
-    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/tree/main",
-    "license": ""
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/tree/82920d643c0dc2f7bfd7255f45f62d386edfe60c",
+    "license": "Tencent Hunyuan 3D 2.1 Community",
+    "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/82920d643c0dc2f7bfd7255f45f62d386edfe60c/LICENSE",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
     "name": "Hunyuan3D-2",
     "topic": "3D",
     "description": "Explore the Hunyuan3D 2 source and setup instructions",
-    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/tree/main",
-    "license": ""
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/tree/f8db63096c8282cb27354314d896feba5ba6ff8a",
+    "license": "Tencent Hunyuan 3D 2.0 Community",
+    "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/f8db63096c8282cb27354314d896feba5ba6ff8a/LICENSE",
+    "usage": "Model terms",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -2029,7 +2931,9 @@
     "topic": "Creative",
     "description": "Generate seamless textures in ComfyUI",
     "url": "https://github.com/spinagon/ComfyUI-seamless-tiling/tree/9225ed5d2293c8cad25a11385ffe681e9b349f14",
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "usage": "Commercial · obligations",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -2037,7 +2941,9 @@
     "topic": "Creative",
     "description": "Design sound effects in a browser",
     "url": "https://github.com/chr15m/jsfxr/tree/b7b6aa27d62f8f356db267276bf54b451555c49d",
-    "license": "Unlicense"
+    "license": "Unlicense",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -2045,7 +2951,9 @@
     "topic": "Creative",
     "description": "Synthesize compact JavaScript sound effects",
     "url": "https://github.com/KilledByAPixel/ZzFX/tree/7e0cd48da2c1cb6b16b4a7ad7e87bf3f0cf321b8",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   },
   {
     "category": "Tools",
@@ -2053,6 +2961,8 @@
     "topic": "Creative",
     "description": "Sequence procedural music with JavaScript",
     "url": "https://github.com/keithclark/ZzFXM/tree/cb07fa9ca36aefd67a0c8c656d2958b62f8ed9fe",
-    "license": "MIT"
+    "license": "MIT",
+    "usage": "Commercial · permissive",
+    "status": "Unverified"
   }
 ]

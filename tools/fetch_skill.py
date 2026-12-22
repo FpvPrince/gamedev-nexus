@@ -8,9 +8,10 @@ from catalog import items, validate
 
 def fetch(name, dest, dry):
     validate()
-    row = next((r for r in items if r["category"] == "Skills" and r["name"] == name), None)
+    row = next((r for r in items if r.get("skill") and name in (r["skill"],r["name"])), None)
     if not row:
         raise SystemExit("Unknown skill. See catalog/skills.md")
+    name = row["skill"]
     url = row["url"]
     if url.startswith("skills/"):
         print("Included:", url)
@@ -34,9 +35,11 @@ def fetch(name, dest, dry):
         subprocess.run(["git", "-C", str(dest), *args], check=True)
 
     git("init", "--quiet")
+    git("config", "core.longpaths", "true")
     git("remote", "add", "origin", "https://github.com/" + repo + ".git")
     git("fetch", "--depth=1", "--no-tags", "origin", ref)
     git("checkout", "--detach", "FETCH_HEAD")
+    git("diff-files", "--quiet")
     if not skill.is_file() or not skill.resolve().is_relative_to(dest):
         raise SystemExit("Check the upstream layout. SKILL.md was not found at its expected path.")
     print("Review the license, instructions, scripts and shared dependencies before using this skill.")

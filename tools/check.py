@@ -8,9 +8,21 @@ import tempfile
 import wave
 from pathlib import Path
 from xml.etree import ElementTree
+from install import registry, plan, install
 from catalog import ROOT, validate, items
 
 validate()
+assert len(registry) == sum(bool(r.get("skill")) for r in items)
+for key in registry:
+    plan([key], related=True)
+try:
+    plan(["godot-gdscript","godot-core"])
+except ValueError as e:
+    assert "Two sources" in str(e)
+else:
+    raise AssertionError("Expected a collision for two godot-gdscript versions")
+payload = (ROOT/"index.html").read_text(encoding="utf8").split("const items=", 1)[1].split(";\nconst get",1)[0]
+assert json.loads(payload)==items
 skills = {r["name"]: r for r in items if r["category"] == "Skills"}
 assert len(skills) == sum(r["category"] == "Skills" for r in items)
 for parents, companions in [
@@ -26,12 +38,21 @@ for f in (ROOT / "assets").glob("*.svg"):
     ElementTree.parse(f)
 for row in items:
     assert row["url"] in (ROOT / "index.html").read_text(encoding="utf8")
-    if row["category"] == "Skills":
+    if row.get("skill"):
         assert row["license"], row["name"]
-        subprocess.run([sys.executable,str(ROOT/"tools/fetch_skill.py"),row["name"],".","--dry-run"],
+        subprocess.run([sys.executable,str(ROOT/"tools/fetch_skill.py"),row["skill"],".","--dry-run"],
                        check=True,stdout=subprocess.DEVNULL)
 with tempfile.TemporaryDirectory() as folder:
     cwd = Path(folder)
+    bundled = [r["skill"] for r in items if r["url"].startswith("skills/")]
+    install(bundled, cwd/"profile")
+    assert all((cwd/"profile"/key/"SKILL.md").is_file() for key in bundled)
+    try:
+        install(bundled, cwd/"profile")
+    except FileExistsError:
+        pass
+    else:
+        raise AssertionError("Installer replaced an existing skill")
     def run(path, *params):
         return subprocess.check_output([sys.executable,str(ROOT/path),*params],cwd=cwd)
     run("skills/nexus-texture/scripts/tile.py", "wood", "--size", "64")

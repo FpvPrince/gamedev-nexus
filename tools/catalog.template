@@ -1,35 +1,56 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GameDev Nexus · Game development toolkit</title>
+<title>GameDev Nexus 1.1 · Offline catalog</title>
 <style>
 *{box-sizing:border-box}body{background:#0b0b0e;color:#ecebe6;font:16px/1.5 system-ui;margin:0 auto;max-width:1160px;padding:4vw}h1{font:normal clamp(30px,5vw,62px) Georgia,serif;letter-spacing:-.03em;line-height:1.07;margin:.35em 0}header{color:#b198d9;font-weight:700;letter-spacing:.16em;font-size:12px}p,small{color:#bcb7c6}nav,#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}nav{margin:30px 0 10px;grid-template-columns:2fr 1fr 1fr}input,select,article{border:1px solid #36323d;border-radius:12px;background:#151419;color:inherit;padding:15px;min-width:0;font:inherit}article{display:flex;flex-direction:column;overflow-wrap:anywhere;padding:20px}article:hover{border-color:#b198d9}a{color:#f4efe3;text-decoration-color:#9a85b9;text-underline-offset:5px;font-size:19px;font-weight:650}small{margin-bottom:10px}article p{font-size:15px;flex:1;margin:10px 0}span{font-size:13px;color:#b198d9}output{display:block;margin:16px 0;color:#cbb8eb} @media(max-width:670px){nav{grid-template-columns:1fr}}
+nav{grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}input{grid-column:1/-1}select{cursor:pointer}button{background:#282333;color:#ecebe6;border:1px solid #524967;border-radius:12px;padding:12px;font:inherit;cursor:pointer}article small{font-size:13px}article span{margin-top:6px}article a.evidence{font:inherit;color:inherit}details{font-size:14px;margin-top:12px;color:#ccc7d6}summary{cursor:pointer;color:#dec7fc}code{display:block;padding:10px;background:#0d0c11;border-radius:8px;margin:8px 0}article[data-status=Tested]{border-top:2px solid #62c3a9}article[data-status=Experimental]{border-top:2px solid #dda86b}
 </style>
-<header>AXIOM RITE &nbsp; / &nbsp; GAMEDEV NEXUS</header>
+<header>AXIOM RITE &nbsp; / &nbsp; GAMEDEV NEXUS &nbsp; / &nbsp; 1.1</header>
 <h1>Game development tools</h1>
-<p>Search by task, name or license. Check the project page for current terms and compatible versions.</p>
-<nav><input id="q" type="search" aria-label="Search" placeholder="Try rigging, audio or glTF"><select id="cat" aria-label="Category"><option value="">All categories</option></select><select id="lic" aria-label="License"><option value="">All licenses</option></select></nav>
+<p>Filter by license, commercial terms, version or test coverage. Tested covers a specific smoke test. Confirm the release terms before shipping.</p>
+<nav><input id="q" type="search" aria-label="Search" placeholder="Try rigging, audio or glTF"><select id="cat" aria-label="Category"><option value="">All categories</option></select><select id="lic" aria-label="License"><option value="">All licenses</option></select>
+<select id="usage" aria-label="Use"><option value="">All use terms</option></select>
+<select id="compatibility" aria-label="Compatibility"><option value="">All version labels</option></select>
+<select id="status" aria-label="Test status"><option value="">All test statuses</option></select>
+<button id="reset">Clear filters</button></nav>
 <output id="count" aria-live="polite"></output><main id="list"></main>
 <script>
 const items=/*DATA*/;
 const get=id=>document.getElementById(id);
-const [q,cat,lic,list]=['q','cat','lic','list'].map(get);
-for(const [el,field] of [[cat,'category'],[lic,'license']]){
- for(const t of [...new Set(items.map(r=>r[field]||'Check license'))].sort())el.add(new Option(t,t));
+const filters={category:get('cat'),license:get('lic'),usage:get('usage'),compatibility:get('compatibility'),status:get('status')};
+const list=get('list'),q=get('q');
+for(const [field,el] of Object.entries(filters)){
+ for(const t of [...new Set(items.map(r=>r[field]||'Unspecified'))].sort())el.add(new Option(t,t));
 }
 function render(){
  list.replaceChildren();
  const terms=q.value.toLowerCase().trim().split(/\s+/);
  for(const r of items){
-  if(cat.value&&r.category!==cat.value||lic.value&&(r.license||'Check license')!==lic.value)continue;
+  if(Object.entries(filters).some(([k,el])=>el.value&&(r[k]||'Unspecified')!==el.value))continue;
   if(!terms.every(w=>Object.values(r).join(' ').toLowerCase().includes(w)))continue;
   const card=document.createElement('article');
-  function add(tag,text){const el=document.createElement(tag);el.textContent=text;card.append(el);return el}
-  add('small',r.category+' · '+r.topic);
+  card.dataset.status=r.status;
+  function add(tag,text,parent=card){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+  add('small',[r.category,r.topic,r.status].join(' · '));
   const a=add('a',r.name+' ↗');a.href=r.url.startsWith('skills/')?r.url+'/SKILL.md':r.url;a.target='_blank';a.rel='noopener noreferrer';
-  add('p',r.description);add('span',r.license||'Check license');list.append(card)
+  add('p',r.description);
+  if(r.compatibility)add('small',r.compatibility);
+  const label=add('span',r.source?'':r.license);
+  if(r.source){const proof=add('a',r.license+' ↗',label);proof.href=r.source;proof.className='evidence'}
+  add('span',r.usage);
+  if(r.skill||r.setup){
+   const more=add('details','');
+   add('summary',r.skill?'Install and dependencies':'Setup notes',more);
+   if(r.setup)add('p',r.setup,more);
+   if(r.requires)add('p','Requires · '+r.requires,more);
+   if(r.related)add('p','Optional · '+r.related,more);
+   if(r.skill)add('code','python tools/install.py ./review '+r.skill+' --dry-run',more)
+  }
+  list.append(card)
  }
  get('count').textContent=list.childElementCount+' / '+items.length
 }
-for(const el of [q,cat,lic])el.addEventListener('input',render);
+for(const el of [q,...Object.values(filters)])el.addEventListener('input',render);
+get('reset').onclick=()=>{for(const el of [q,...Object.values(filters)])el.value='';render()};
 render();
 </script></html>
