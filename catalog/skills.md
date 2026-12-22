@@ -1,20 +1,20 @@
-# Skills · 67
+# Skills · 70
 
 [Home](../README.md) · [JSON](../catalog.json)
 
 | Resource | Category | Use case | License¹ |
 |---|---|---|---|
-| [godot-gdscript](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript) | Godot | Write and review GDScript | — |
-| [godot-nodes-scenes](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-nodes-scenes) | Godot | Organize scene trees, nodes and instancing | — |
-| [godot-signals-groups](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-signals-groups) | Godot | Connect signals and groups for damage, events and UI | — |
-| [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-3d-essentials) | Godot | Set up 3D coordinates, cameras, lighting and environments | — |
-| [godot-physics](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-physics) | Godot | Configure collision layers, masks, raycasts and hit detection | — |
-| [godot-animation](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-animation) | Godot | Manage animation playback and transitions with AnimationTree | — |
-| [godot-shaders](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-shaders) | Godot | Write shaders for materials and visual effects | — |
-| [godot-gdscript-headless-testing](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript-headless-testing) | Godot | Run automated tests without a window and verify exit codes | — |
-| [godot-combat-system](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-combat-system) | Godot | Calculate damage and manage invulnerability windows | — |
-| [godot-inventory-system](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-inventory-system) | Godot | Implement inventory slots, stacks and drag-and-drop | — |
-| [godot-verify](https://github.com/ziva-sh/godot-skills/tree/main/skills/godot-verify) | Godot | Check scripts, scenes and engine logs | — |
+| [godot-gdscript](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript) | Godot | Write and review GDScript | Apache-2.0 |
+| [godot-nodes-scenes](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-nodes-scenes) | Godot | Organize scene trees, nodes and instancing | Apache-2.0 |
+| [godot-signals-groups](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-signals-groups) | Godot | Connect signals and groups for damage, events and UI | Apache-2.0 |
+| [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-3d-essentials) | Godot | Set up 3D coordinates, cameras, lighting and environments | Apache-2.0 |
+| [godot-physics](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-physics) | Godot | Configure collision layers, masks, raycasts and hit detection | Apache-2.0 |
+| [godot-animation](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-animation) | Godot | Manage animation playback and transitions with AnimationTree | Apache-2.0 |
+| [godot-shaders](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-shaders) | Godot | Write shaders for materials and visual effects | Apache-2.0 |
+| [godot-gdscript-headless-testing](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript-headless-testing) | Godot | Run automated tests without a window and verify exit codes | Apache-2.0 |
+| [godot-combat-system](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-combat-system) | Godot | Calculate damage and manage invulnerability windows | LGPL-3.0 |
+| [godot-inventory-system](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-inventory-system) | Godot | Implement inventory slots, stacks and drag-and-drop | LGPL-3.0 |
+| [godot-verify](https://github.com/ziva-sh/godot-skills/tree/f3199da6413bc40bfb8733bd0189761c237c64cf/skills/godot-verify) | Godot | Check scripts, scenes and engine logs | MIT |
 | [blender-core](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-core) | EL4CTEO | Run Blender through the command line or MCP and check the environment | MIT |
 | [blender-animation](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-animation) | EL4CTEO | Edit keyframes, motion curves and animation loops | MIT |
 | [blender-character-rigging](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-character-rigging) | EL4CTEO | Build character skeletons and controls and check skin deformation | MIT |
@@ -24,12 +24,15 @@
 | [game-feel](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-feel) | gamedev-skills | Tune recoil, hit pauses and camera feedback | Apache-2.0 |
 | [camera-systems](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/camera-systems) | gamedev-skills | Build and tune gameplay cameras | Apache-2.0 |
 | [ai-behavior-trees-utility-ai](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai) | gamedev-skills | Design NPC decisions with behavior trees and utility scores | Apache-2.0 |
-| [godot-core](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-core) | EL4CTEO | Match Godot APIs to the installed engine and run headless checks | MIT |
+| [godot-core](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-core) | EL4CTEO | Match Godot APIs to the installed engine and run headless checks · Pair with EL4CTEO’s godot-gdscript or godot-csharp | MIT |
+| [godot-gdscript-el4cteo](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-gdscript) | EL4CTEO | Check GDScript with gd_check.py alongside godot-core and godot-testing-debug | MIT |
+| [godot-csharp](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-csharp) | EL4CTEO | Build and check Godot .NET projects alongside godot-core and godot-testing-debug | MIT |
 | [godot-navigation-ai](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-navigation-ai) | EL4CTEO | Set up navigation meshes, agents and pathfinding | MIT |
-| [godot-testing-debug](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-testing-debug) | EL4CTEO | Debug scenes and structure repeatable tests | MIT |
-| [animation-quality-gate](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate) | roble3 | Review movement, timing, foot contact and loop seams | MIT |
-| [reference-to-3d](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d) | roble3 | Plan a 3D model from reference art and check its silhouette | MIT |
-| [multiview-fit-loop](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/multiview-fit-loop) | roble3 | Compare multiple views and refine the mesh against references | MIT |
+| [godot-testing-debug](https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-testing-debug) | EL4CTEO | Debug scenes and structure repeatable tests · Pair with EL4CTEO’s godot-gdscript or godot-csharp | MIT |
+| [animation-quality-gate](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate) | roble3 | Review movement, timing, foot contact and loop seams · Requires text-to-blender | MIT |
+| [reference-to-3d](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d) | roble3 | Plan a 3D model from reference art and check its silhouette · Requires text-to-blender | MIT |
+| [multiview-fit-loop](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/multiview-fit-loop) | roble3 | Compare multiple views and refine the mesh against references · Requires text-to-blender | MIT |
+| [text-to-blender](https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/text-to-blender) | roble3 | Drive Blender through MCP and provide shared helpers for roble3 skills | MIT |
 | [blender-game-optimization](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-game-optimization) | EL4CTEO | Reduce geometry and material costs for real-time rendering | MIT |
 | [blender-retopology-uv](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-retopology-uv) | EL4CTEO | Rebuild topology and lay out UVs | MIT |
 | [blender-pbr-materials](https://github.com/EL4CTEO/blender-skills/tree/164b01d081a3a45920402b527c0dddb4b02a3b14/skills/blender-pbr-materials) | EL4CTEO | Set up physically based materials in Blender | MIT |

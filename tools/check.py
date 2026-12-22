@@ -1,5 +1,6 @@
 """Offline smoke tests. Writes only inside a temporary directory."""
 import json
+import shutil
 import struct
 import subprocess
 import sys
@@ -10,11 +11,23 @@ from xml.etree import ElementTree
 from catalog import ROOT, validate, items
 
 validate()
+skills = {r["name"]: r for r in items if r["category"] == "Skills"}
+assert len(skills) == sum(r["category"] == "Skills" for r in items)
+for parents, companions in [
+    (["godot-core", "godot-testing-debug"], ["godot-gdscript-el4cteo", "godot-csharp"]),
+    (["animation-quality-gate", "reference-to-3d", "multiview-fit-loop"], ["text-to-blender"]),
+]:
+    for parent in parents:
+        base = skills[parent]["url"].rsplit("/", 1)[0]
+        for companion in companions:
+            assert skills[companion]["url"] == base + "/" + companion.removesuffix("-el4cteo")
+
 for f in (ROOT / "assets").glob("*.svg"):
     ElementTree.parse(f)
 for row in items:
     assert row["url"] in (ROOT / "index.html").read_text(encoding="utf8")
     if row["category"] == "Skills":
+        assert row["license"], row["name"]
         subprocess.run([sys.executable,str(ROOT/"tools/fetch_skill.py"),row["name"],".","--dry-run"],
                        check=True,stdout=subprocess.DEVNULL)
 with tempfile.TemporaryDirectory() as folder:
@@ -37,4 +50,15 @@ with tempfile.TemporaryDirectory() as folder:
     payload = b'{"asset":{"version":"2.0"}} '
     (cwd/"test.glb").write_bytes(struct.pack("<4sIII4s",b"glTF",2,20+len(payload),len(payload),b"JSON")+payload)
     assert json.loads(run("tools/glb_report.py","test.glb"))["triangles"]==0
+    for name in ("nexus-blender-review", "nexus-hunyuan3d-local"):
+        copied = shutil.copytree(ROOT / "skills" / name, cwd / name)
+        instructions = (copied / "SKILL.md").read_text(encoding="utf8")
+        report = copied / "scripts/glb_report.py"
+        assert "scripts/glb_report.py" in instructions
+        assert report.read_bytes() == (ROOT / "tools/glb_report.py").read_bytes()
+        assert json.loads(run(report, "test.glb"))["triangles"] == 0
+        if name == "nexus-hunyuan3d-local":
+            assert "workflows/hunyuan.json" in instructions
+            graph = copied / "workflows/hunyuan.json"
+            assert graph.read_bytes() == (ROOT / "workflows/hunyuan.json").read_bytes()
 print("PASS",len(items),"entries, local paths, SVG, audio, maps, workflows and GLB")

@@ -1076,7 +1076,7 @@
     "name": "Rigify",
     "topic": "Rigging",
     "description": "Build a control rig on a copy of your character",
-    "url": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/introduction.html",
+    "url": "https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/introduction.html",
     "license": "Bundled with Blender"
   },
   {
@@ -1092,7 +1092,7 @@
     "name": "Node Wrangler",
     "topic": "UVs and materials",
     "description": "Connect PBR texture maps more quickly",
-    "url": "https://docs.blender.org/manual/en/latest/addons/node/node_wrangler.html",
+    "url": "https://docs.blender.org/manual/en/4.5/addons/node/node_wrangler.html",
     "license": "Bundled with Blender"
   },
   {
@@ -1100,7 +1100,7 @@
     "name": "glTF 2.0",
     "topic": "Godot",
     "description": "Export game models as GLB and check animation clips on reimport",
-    "url": "https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html",
+    "url": "https://docs.blender.org/manual/en/4.5/addons/import_export/scene_gltf2.html",
     "license": "Bundled with Blender"
   },
   {
@@ -1108,88 +1108,88 @@
     "name": "godot-gdscript",
     "topic": "Godot",
     "description": "Write and review GDScript",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-nodes-scenes",
     "topic": "Godot",
     "description": "Organize scene trees, nodes and instancing",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-nodes-scenes",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-nodes-scenes",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-signals-groups",
     "topic": "Godot",
     "description": "Connect signals and groups for damage, events and UI",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-signals-groups",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-signals-groups",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-3d-essentials",
     "topic": "Godot",
     "description": "Set up 3D coordinates, cameras, lighting and environments",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-3d-essentials",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-3d-essentials",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-physics",
     "topic": "Godot",
     "description": "Configure collision layers, masks, raycasts and hit detection",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-physics",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-physics",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-animation",
     "topic": "Godot",
     "description": "Manage animation playback and transitions with AnimationTree",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-animation",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-animation",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-shaders",
     "topic": "Godot",
     "description": "Write shaders for materials and visual effects",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-shaders",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-shaders",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-gdscript-headless-testing",
     "topic": "Godot",
     "description": "Run automated tests without a window and verify exit codes",
-    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript-headless-testing",
-    "license": ""
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript-headless-testing",
+    "license": "Apache-2.0"
   },
   {
     "category": "Skills",
     "name": "godot-combat-system",
     "topic": "Godot",
     "description": "Calculate damage and manage invulnerability windows",
-    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-combat-system",
-    "license": ""
+    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-combat-system",
+    "license": "LGPL-3.0"
   },
   {
     "category": "Skills",
     "name": "godot-inventory-system",
     "topic": "Godot",
     "description": "Implement inventory slots, stacks and drag-and-drop",
-    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/main/skills/godot-inventory-system",
-    "license": ""
+    "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills/tree/db004d74c40686ca2f7a35fe067b119a9cda593e/skills/godot-inventory-system",
+    "license": "LGPL-3.0"
   },
   {
     "category": "Skills",
     "name": "godot-verify",
     "topic": "Godot",
     "description": "Check scripts, scenes and engine logs",
-    "url": "https://github.com/ziva-sh/godot-skills/tree/main/skills/godot-verify",
-    "license": ""
+    "url": "https://github.com/ziva-sh/godot-skills/tree/f3199da6413bc40bfb8733bd0189761c237c64cf/skills/godot-verify",
+    "license": "MIT"
   },
   {
     "category": "Skills",
@@ -1267,8 +1267,24 @@
     "category": "Skills",
     "name": "godot-core",
     "topic": "EL4CTEO",
-    "description": "Match Godot APIs to the installed engine and run headless checks",
+    "description": "Match Godot APIs to the installed engine and run headless checks · Pair with EL4CTEO’s godot-gdscript or godot-csharp",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-core",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-gdscript-el4cteo",
+    "topic": "EL4CTEO",
+    "description": "Check GDScript with gd_check.py alongside godot-core and godot-testing-debug",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-gdscript",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "godot-csharp",
+    "topic": "EL4CTEO",
+    "description": "Build and check Godot .NET projects alongside godot-core and godot-testing-debug",
+    "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-csharp",
     "license": "MIT"
   },
   {
@@ -1283,7 +1299,7 @@
     "category": "Skills",
     "name": "godot-testing-debug",
     "topic": "EL4CTEO",
-    "description": "Debug scenes and structure repeatable tests",
+    "description": "Debug scenes and structure repeatable tests · Pair with EL4CTEO’s godot-gdscript or godot-csharp",
     "url": "https://github.com/EL4CTEO/godot-skills/tree/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-testing-debug",
     "license": "MIT"
   },
@@ -1291,7 +1307,7 @@
     "category": "Skills",
     "name": "animation-quality-gate",
     "topic": "roble3",
-    "description": "Review movement, timing, foot contact and loop seams",
+    "description": "Review movement, timing, foot contact and loop seams · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate",
     "license": "MIT"
   },
@@ -1299,7 +1315,7 @@
     "category": "Skills",
     "name": "reference-to-3d",
     "topic": "roble3",
-    "description": "Plan a 3D model from reference art and check its silhouette",
+    "description": "Plan a 3D model from reference art and check its silhouette · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d",
     "license": "MIT"
   },
@@ -1307,8 +1323,16 @@
     "category": "Skills",
     "name": "multiview-fit-loop",
     "topic": "roble3",
-    "description": "Compare multiple views and refine the mesh against references",
+    "description": "Compare multiple views and refine the mesh against references · Requires text-to-blender",
     "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/multiview-fit-loop",
+    "license": "MIT"
+  },
+  {
+    "category": "Skills",
+    "name": "text-to-blender",
+    "topic": "roble3",
+    "description": "Drive Blender through MCP and provide shared helpers for roble3 skills",
+    "url": "https://github.com/roble3/cc-blender-skill/tree/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/text-to-blender",
     "license": "MIT"
   },
   {
@@ -1921,10 +1945,10 @@
   },
   {
     "category": "Tools",
-    "name": "Material Maker skill",
+    "name": "Material Maker guide",
     "topic": "Creative",
-    "description": "Build material graphs",
-    "url": "https://github.com/mulosbron/game-dev-skills/tree/main/skills/material-maker",
+    "description": "Build procedural PBR graphs with the Material Maker reference in the Game Asset Engineering Toolkit",
+    "url": "https://github.com/mulosbron/game-dev-skills/blob/b42e7281b92144859076ed200cf63bf7f23e0dd9/references/material-maker.md",
     "license": ""
   },
   {

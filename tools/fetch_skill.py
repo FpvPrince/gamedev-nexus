@@ -15,7 +15,7 @@ def fetch(name, dest, dry):
     if url.startswith("skills/"):
         print("Included:", url)
         return
-    match = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+)/tree/(main|[0-9a-f]{40})(?:/([\w./-]+))?", url)
+    match = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+)/tree/([0-9a-f]{40})(?:/([\w./-]+))?", url)
     if not match:
         raise SystemExit("Open the upstream link manually")
     repo, ref, folder = match.groups()

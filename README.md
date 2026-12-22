@@ -15,13 +15,13 @@
 
 # GAMEDEV NEXUS
 
-Find a Godot plug-in, choose a Blender tool or try a local workflow for generating assets. GameDev Nexus indexes **254 resources** and includes six agent skills, Python utilities and a ComfyUI workflow.
+Find a Godot plug-in, choose a Blender tool or try a local workflow for generating assets. GameDev Nexus indexes **257 resources** and includes six agent skills, Python utilities and a ComfyUI workflow.
 
 | Collection | Entries | What you can do |
 | --- | ---: | --- |
 | [Godot](catalog/godot.md) | 65 | Prototype movement, combat, cameras, UI and inventory systems |
 | [Blender](catalog/blender.md) | 73 | Refine meshes, rig characters, bake materials and export assets |
-| [Agent skills](catalog/skills.md) | 67 | Use six bundled skills or explore 61 upstream skills |
+| [Agent skills](catalog/skills.md) | 70 | Use six bundled skills or explore 64 upstream skills |
 | [Creative and production tools](catalog/tools.md) | 49 | Work with 3D generation, images, sound, music and profiling |
 
 ## Quick start
@@ -51,7 +51,14 @@ python tools/fetch_skill.py blender-core ../nexus-review --dry-run
 python tools/fetch_skill.py blender-core ../nexus-review
 ```
 
-The helper checks out the author's repository and prints the path to the skill. It leaves installation to you. Review the license, instructions and scripts before enabling a skill. Some projects keep dependencies in a shared folder outside the skill directory.
+The helper checks out the author's repository and prints the path to the skill. It leaves installation to you. Review the license, instructions and scripts before enabling a skill. All upstream entries in the [skills catalog](catalog/skills.md) use a fixed commit. Keep shared files and sibling folders together when installing third-party skills.
+
+| Skill | Companion folders from the same checkout |
+| --- | --- |
+| EL4CTEO’s `godot-core` and `godot-testing-debug` | Keep `skills/godot-gdscript` for GDScript or `skills/godot-csharp` for C#. Keep both for mixed projects. |
+| roble3’s `animation-quality-gate`, `reference-to-3d` and `multiview-fit-loop` | Keep `plugin/skills/text-to-blender` beside the selected skills and configure Blender MCP. |
+
+Use `godot-gdscript-el4cteo` with the fetch helper to select EL4CTEO’s version directly. Its installed folder must remain `godot-gdscript`. The separate `godot-gdscript` catalog entry comes from gamedev-skills. Choose one per agent profile to avoid a name collision.
 
 ## From concept art to Godot
 

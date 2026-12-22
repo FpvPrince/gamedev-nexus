@@ -39,7 +39,7 @@
 | [ACE-Step skill](https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep) | Creative | Control music generation | — |
 | [ACE-Step songwriting](https://github.com/ACE-Music/ace-step-skills/tree/main/skills/acestep-songwriting) | Creative | Plan song structure | — |
 | [Forge Texture](https://github.com/luminary19/atelier/tree/main/skills/forge-texture) | Creative | Prepare game textures | — |
-| [Material Maker skill](https://github.com/mulosbron/game-dev-skills/tree/main/skills/material-maker) | Creative | Build material graphs | — |
+| [Material Maker guide](https://github.com/mulosbron/game-dev-skills/blob/b42e7281b92144859076ed200cf63bf7f23e0dd9/references/material-maker.md) | Creative | Build procedural PBR graphs with the Material Maker reference in the Game Asset Engineering Toolkit | — |
 | [ComfyUI Workflow Runner](https://github.com/budihartono/skill-comfyui-workflow-runner) | Creative | Work with a local ComfyUI instance | — |
 | [Git](https://git-scm.com/download/win) | 3D | Install Git for Windows | — |
 | [Hunyuan3D 2.0](https://huggingface.co/tencent/Hunyuan3D-2) | 3D | Download weights for image-to-3D generation | — |

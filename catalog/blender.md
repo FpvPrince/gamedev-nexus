@@ -73,9 +73,9 @@
 | [Rokoko Studio Live](https://github.com/Rokoko/rokoko-studio-live-blender) | Animation | Retarget motion capture. Check service access and licensing | LGPL-3.0 |
 | [Blender-Godot Pipeline](https://store.godotengine.org/asset/michael-jared/blender-godot-pipeline/) | Godot | Transfer complex scenes, collisions, materials and MultiMesh data. Check pricing | Check with author |
 | [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) | Rigging · Paid | Paid rigging, animation retargeting and export tools for character production | Check with author |
-| [Rigify](https://docs.blender.org/manual/en/latest/addons/rigging/rigify/introduction.html) | Rigging | Build a control rig on a copy of your character | Bundled with Blender |
+| [Rigify](https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/introduction.html) | Rigging | Build a control rig on a copy of your character | Bundled with Blender |
 | [Pose Library](https://docs.blender.org/manual/en/latest/animation/armatures/posing/editing/pose_library.html) | Animation | Store and reuse key poses for attacks and blocks | Bundled with Blender |
-| [Node Wrangler](https://docs.blender.org/manual/en/latest/addons/node/node_wrangler.html) | UVs and materials | Connect PBR texture maps more quickly | Bundled with Blender |
-| [glTF 2.0](https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html) | Godot | Export game models as GLB and check animation clips on reimport | Bundled with Blender |
+| [Node Wrangler](https://docs.blender.org/manual/en/4.5/addons/node/node_wrangler.html) | UVs and materials | Connect PBR texture maps more quickly | Bundled with Blender |
+| [glTF 2.0](https://docs.blender.org/manual/en/4.5/addons/import_export/scene_gltf2.html) | Godot | Export game models as GLB and check animation clips on reimport | Bundled with Blender |
 
 ¹ License labels reflect the catalog snapshot. A dash means the license is unconfirmed. Check the terms for the exact release before use.
