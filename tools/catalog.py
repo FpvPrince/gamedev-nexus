@@ -53,7 +53,7 @@ def build():
             if row.get("source"):
                 lic = f'[{lic}]({row["source"]})'
             fields = [f'[{name}]({url})', row['topic'], "<br>".join(details),lic+"<br>"+row["usage"],
-                      row.get('compatibility','—'),row['status']]
+                      row.get('compatibility','-'),row['status']]
             lines.append('| '+' | '.join(x.replace('|',r'\|') for x in fields)+' |')
         lines += ['','¹ License labels reflect the catalog snapshot. A dash in compatibility means the version is unspecified. Check the terms for the exact release before use.']
         (ROOT/'catalog'/(cat.lower()+'.md')).write_text('\n'.join(lines)+'\n',encoding='utf8')

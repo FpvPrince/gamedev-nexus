@@ -1,6 +1,4 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="GameDev Nexus · banner" width="100%"></picture>
-</p>
+<p align="center"><img src="assets/axiom-rite.svg" width="100%" alt="AXIOM RITE / GameDev Nexus"></p>
 
 <p align="center">
 <a href="#quick-start">Quick start</a> &nbsp; · &nbsp; <a href="#agent-skills">Agent skills</a> &nbsp; · &nbsp; <a href="https://github.com/FpvPrince/gamedev-nexus/archive/refs/heads/main.zip"><b>Download ZIP</b></a> &nbsp; · &nbsp; <a href="CONTRIBUTING.md">Contribute</a>
@@ -103,3 +101,7 @@ Version labels record upstream minimums, documentation editions or tested engine
 The [MIT license](LICENSE) covers GameDev Nexus's original code and documentation. Linked projects, weights, datasets and assets retain their own terms. The catalog includes free resources, samples and paid alternatives. Check compatibility and usage rights for the release you plan to use.
 
 [ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; AXIOM RITE
+
+---
+
+<p align="center"><a href="https://github.com/FpvPrince">ISHARADJA</a> &nbsp; / &nbsp; <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> &nbsp; / &nbsp; <a href="mailto:isharadja69@gmail.com">isharadja69@gmail.com</a></p>
